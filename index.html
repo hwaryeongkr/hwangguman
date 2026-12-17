@@ -1,0 +1,1589 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>황금안 아기님에서 대륙 거상까지</title>
+<meta name="description" content="황금안 아기님에서 대륙 거상까지 — 크랙 캐릭터톡 로판. 프롤로그 웹툰과 작품 정보.">
+<meta name="theme-color" content="#ffffff">
+<style>
+:root{
+  --ink:#16130f; --ink-2:#4b443a; --ink-3:#8b8172;
+  --gold:#c79a45; --gold-2:#e7c37c; --gold-4:#8a6425;
+  --paper:#fff; --ivory:#fbf7ef; --line:#eae2d4; --line-2:#f2ebdf;
+  --safe: env(safe-area-inset-bottom, 0px);
+  --barh:54px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);
+  font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;
+  font-size:16px;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased;
+  word-break:keep-all;overflow-wrap:break-word;padding-bottom:calc(66px + var(--safe))}
+body.locked{overflow:hidden}
+img{max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+a{color:inherit}
+
+/* ===================== appetizer: top bar ===================== */
+.vbar{position:fixed;left:0;right:0;top:0;z-index:80;background:rgba(255,255,255,.94);
+  -webkit-backdrop-filter:saturate(1.3) blur(14px);backdrop-filter:saturate(1.3) blur(14px);
+  border-bottom:1px solid #efe9dd}
+.vbar-in{display:flex;align-items:center;gap:6px;height:var(--barh);padding:0 6px 0 4px;max-width:1080px;margin:0 auto}
+.iconbtn{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;color:#2c2620;flex:0 0 auto}
+.iconbtn:active{background:#f3eee5}
+.iconbtn svg{width:19px;height:19px;display:block}
+.vb-key{min-width:0;flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;padding:0 2px;text-align:left}
+.vb-title{font-size:12.5px;font-weight:600;letter-spacing:-.02em;color:#231d17;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+.vb-sub{display:flex;align-items:center;gap:5px;font-size:10.5px;color:var(--gold-4);line-height:1.35;white-space:nowrap}
+.vb-sub b{font-weight:700}
+.vb-sub i{width:1px;height:9px;background:#e2d8c6;display:inline-block}
+.pill16{font-size:9px;font-weight:700;border:1px solid #d8b978;color:#9a7129;border-radius:3px;padding:0 3px;line-height:13px;flex:0 0 auto}
+.bgmbtn .eq{display:none;align-items:flex-end;gap:1.5px;height:13px}
+.bgmbtn.on .eq{display:flex}
+.bgmbtn.on .note{display:none}
+.bgmbtn .eq i{width:2px;background:var(--gold);border-radius:1px;animation:eq .9s ease-in-out infinite}
+.bgmbtn .eq i:nth-child(1){height:5px}
+.bgmbtn .eq i:nth-child(2){height:11px;animation-delay:.15s}
+.bgmbtn .eq i:nth-child(3){height:8px;animation-delay:.3s}
+.bgmbtn .eq i:nth-child(4){height:13px;animation-delay:.45s}
+@keyframes eq{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1)}}
+
+/* ===================== work home ===================== */
+.home{padding-top:var(--barh)}
+.hero{position:relative;padding:22px 18px 20px;text-align:center;overflow:hidden;
+  background:radial-gradient(78% 74% at 50% 0%,#fdf4e2 0%,#fffdf8 52%,#fff 88%)}
+.hero::after{content:'';position:absolute;left:50%;bottom:-46px;transform:translateX(-50%);width:520px;height:120px;
+  background:radial-gradient(50% 60% at 50% 50%,rgba(226,189,116,.26),transparent 70%);pointer-events:none}
+.cover{position:relative;width:min(62vw,238px);margin:0 auto;aspect-ratio:2/3;border-radius:6px;overflow:hidden;
+  box-shadow:0 2px 0 #d9cbb2,0 22px 44px -20px rgba(70,50,24,.6),0 0 0 1px rgba(120,90,40,.16);background:#e9e2d4}
+.cover img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.cover::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 52%,rgba(24,17,10,.6))}
+.cover .ct{position:absolute;left:10px;right:10px;bottom:9px;z-index:2;text-align:left;color:#fff}
+.cover .ct b{display:block;font-family:'Hahmlet';font-size:12.5px;letter-spacing:.02em;line-height:1.32;text-shadow:0 1px 8px rgba(0,0,0,.65)}
+.cover .ct span{font-size:8.5px;letter-spacing:.16em;opacity:.8}
+.cover .age{position:absolute;right:8px;top:8px;z-index:2;font-size:9.5px;font-weight:700;color:#fff;
+  background:rgba(22,16,10,.6);border:1px solid rgba(255,255,255,.55);border-radius:4px;padding:1px 5px}
+.herotx{margin-top:16px;position:relative;z-index:2}
+.htitle{font-family:'Hahmlet';font-weight:400;font-size:clamp(20px,5.6vw,26px);line-height:1.38;letter-spacing:-.03em;margin:0}
+.htitle em{font-style:normal;color:#9d7529}
+.hmeta{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:9px;flex-wrap:wrap;font-size:11px;color:#8a8071}
+.hmeta .b{color:#966f2c;background:#fdf3df;border:1px solid #eed9b2;border-radius:4px;padding:1px 6px;font-weight:600;font-size:10.5px}
+.hmeta i{width:1px;height:9px;background:#e2d8c6;display:inline-block}
+.tagline{font-family:'Hahmlet';font-size:12.5px;color:#6f6555;line-height:1.8;margin:10px auto 0;max-width:22em}
+.hact{display:flex;flex-direction:column;gap:8px;margin:18px auto 0;max-width:340px}
+.btn-gold{display:flex;align-items:center;justify-content:center;gap:7px;height:46px;border-radius:8px;
+  background:linear-gradient(170deg,#e3c07f,#c99a45 58%,#b3832f);color:#fff;font-size:14px;font-weight:700;
+  letter-spacing:-.01em;text-decoration:none;box-shadow:0 8px 18px -10px rgba(160,115,35,.9),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-gold svg{width:15px;height:15px}
+.btn-gold:active{transform:translateY(1px)}
+.btn-line{display:flex;align-items:center;justify-content:center;gap:7px;height:44px;border-radius:8px;
+  background:#fff;border:1px solid #e0d6c4;color:#3f382e;font-size:13px;font-weight:600;text-decoration:none}
+.btn-line svg{width:14px;height:14px;color:#b8873a}
+.btn-line:active{background:#faf6ee}
+
+.tabs{position:sticky;top:var(--barh);z-index:40;display:flex;background:rgba(255,255,255,.97);
+  border-bottom:1px solid var(--line);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.tabs button{flex:1;position:relative;height:46px;font-size:13.5px;font-weight:600;color:#9a9082;letter-spacing:-.01em}
+.tabs button.on{color:#1b1712}
+.tabs button.on::after{content:'';position:absolute;left:50%;bottom:-1px;transform:translateX(-50%);width:34px;height:2.5px;
+  background:linear-gradient(90deg,var(--gold-2),var(--gold));border-radius:2px}
+.pane{display:none;padding-bottom:18px}
+.pane.on{display:block}
+
+.eplhead{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:14px 18px 6px;font-size:10.5px;color:#8d8272}
+.eplhead b{font-size:12.5px;color:#2b251e;font-weight:700;white-space:nowrap}
+.eprow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:11px 18px;border-bottom:1px solid var(--line-2)}
+.eprow:active{background:#fbf8f2}
+.eprow .th{flex:0 0 54px;width:54px;aspect-ratio:2/3;border-radius:5px;overflow:hidden;background:#efe9dd;
+  box-shadow:0 1px 0 rgba(120,90,40,.15)}
+.eprow .th img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.eprow .tx{flex:1;min-width:0}
+.eprow .tx b{display:block;font-size:13px;font-weight:700;color:#201b15;letter-spacing:-.02em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.eprow .tx b em{font-style:normal;font-weight:400;font-family:'Hahmlet';color:#82745f;font-size:12px;margin-left:4px}
+.eprow .tx span{display:block;font-size:10.5px;color:#9b9081;margin-top:2px;letter-spacing:-.01em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.eprow .st{flex:0 0 auto;font-size:10px;font-weight:700;padding:3px 7px;border-radius:4px}
+.eprow .st.open{color:#fff;background:linear-gradient(170deg,#d9b271,#b98c3f)}
+.eprow .st.soon{color:#9d9284;background:#f4f0e8}
+.eprow.locked .th{filter:grayscale(.55);opacity:.8}
+.eprow.locked .tx b{color:#6f6659}
+.epnotice{margin:12px 18px 0;padding:11px 13px;background:#fbf7ee;border:1px solid #f0e6d4;border-radius:8px;
+  font-size:11.5px;line-height:1.7;color:#7d715f}
+.epnotice b{color:#96712d;font-weight:700}
+
+.sec{padding:20px 18px 4px}
+.sechead{display:flex;align-items:center;gap:9px;margin-bottom:12px}
+.sechead span{font-family:'Hahmlet';font-size:10.5px;letter-spacing:.24em;color:#b39a6e;white-space:nowrap}
+.sechead h2{font-family:'Hahmlet';font-weight:400;font-size:17px;margin:0;letter-spacing:-.02em;color:#241f19;white-space:nowrap}
+.sechead i{flex:1;height:1px;background:#ece2cf}
+.about p{font-family:'Hahmlet';font-size:13px;line-height:1.9;color:#3d362c;margin:0 0 11px;letter-spacing:-.005em}
+.about p:last-of-type{margin-bottom:0}
+.about .accent{color:#9d7529}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tag{font-size:10.5px;color:#8a6c36;background:#fdf6e6;border:1px solid #eeddba;border-radius:999px;padding:2px 9px;font-family:'Hahmlet'}
+.facts{margin:14px 0 0;border-top:1px dashed #e8dcc6;padding-top:12px;display:grid;gap:7px}
+.facts div{display:flex;gap:9px;font-size:11.5px;line-height:1.55}
+.facts dt{flex:0 0 3.9em;color:#a3906c;font-family:'Hahmlet';font-size:10.5px;letter-spacing:.04em;padding-top:1px}
+.facts dd{margin:0;color:#4f463b}
+.world{display:grid;gap:8px}
+.wcard{display:flex;gap:11px;background:#fffdf8;border:1px solid #f0e6d4;border-radius:10px;padding:11px 12px}
+.wcard .n{flex:0 0 22px;font-family:'Hahmlet';font-size:11px;color:#c0a268;padding-top:2px}
+.wcard b{display:block;font-size:12.5px;color:#2b251e;letter-spacing:-.01em}
+.wcard p{margin:2px 0 0;font-size:11.5px;line-height:1.6;color:#7c7161}
+
+.cast{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card .ph{position:relative;aspect-ratio:3/3.6;background:#f1ece2;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 14%}
+.card .ph::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 62%,rgba(28,20,12,.5))}
+.card .role{position:absolute;left:7px;top:7px;z-index:2;font-family:'Hahmlet';font-size:9px;color:#5a4526;
+  background:rgba(255,252,244,.92);border:1px solid #ecd9b2;border-radius:999px;padding:1px 6px}
+.card .nm{position:absolute;left:9px;right:9px;bottom:6px;z-index:2;color:#fff;font-family:'Hahmlet';
+  font-size:13px;letter-spacing:.04em;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.card .tx{padding:8px 10px 10px}
+.card .tx p{margin:0;font-size:11px;line-height:1.55;color:#5b5142;letter-spacing:-.01em}
+.card .tx .look{display:block;margin-top:4px;font-family:'Hahmlet';font-size:10px;color:#a08350;letter-spacing:-.01em}
+.subheads{display:flex;align-items:center;gap:8px;margin:18px 0 9px}
+.subheads span{font-family:'Hahmlet';font-size:11px;letter-spacing:.2em;color:#a3906c;white-space:nowrap}
+.subheads i{flex:1;height:1px;background:#ece2cf}
+.cast.side{grid-template-columns:repeat(3,1fr);gap:8px}
+.cast.side .card .ph{aspect-ratio:1/1.18}
+.cast.side .card .nm{font-size:11px}
+.cast.side .card .tx{padding:6px 7px 8px}
+.cast.side .card .tx p{font-size:9.5px;line-height:1.45}
+
+.chatwrap{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 18px 8px;margin:0 -18px;scrollbar-width:none}
+.chatwrap::-webkit-scrollbar{display:none}
+.chat{flex:0 0 78%;scroll-snap-align:center;background:#fff;border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;box-shadow:0 12px 24px -22px rgba(80,60,30,.8)}
+.chat .chead{display:flex;align-items:center;gap:8px;padding:9px 11px;background:linear-gradient(180deg,#fffdf8,#fbf6ea);
+  border-bottom:1px solid #f1e8d8}
+.chat .chead img{width:28px;height:28px;border-radius:50%;object-fit:cover;object-position:50% 18%;flex:0 0 auto}
+.chat .chead b{font-size:12px;letter-spacing:-.01em;display:block;line-height:1.3}
+.chat .chead span{font-size:9.5px;color:#a2947c;display:block;line-height:1.2}
+.chat .chead .on{margin-left:auto;font-size:9px;color:#8aa27a;display:flex;align-items:center;gap:3px}
+.chat .chead .on::before{content:'';width:5px;height:5px;border-radius:50%;background:#8cb87a}
+.chat .bub{padding:11px 11px 13px;display:flex;flex-direction:column;gap:7px;min-height:96px}
+.chat .b{max-width:86%;font-size:11.5px;line-height:1.5;padding:8px 10px;border-radius:12px;letter-spacing:-.01em}
+.chat .b.them{align-self:flex-start;background:#f6f2e9;color:#372f25;border-top-left-radius:4px}
+.chat .b.me{align-self:flex-end;background:linear-gradient(170deg,#e8c98d,#d3a95c);color:#fff;border-top-right-radius:4px}
+.chat .cfoot{display:flex;align-items:center;gap:6px;padding:8px 10px;border-top:1px solid #f2ead9;background:#fffdf9}
+.chat .cfoot span{flex:1;font-size:10px;color:#b3a894;background:#f7f3ea;border-radius:999px;padding:5px 9px}
+.chat .cfoot button{font-size:10px;font-weight:700;color:#a87f36}
+
+.infocta{margin:18px 18px 0;padding:16px;border-radius:12px;background:linear-gradient(170deg,#fff8e9,#f8eed8);
+  border:1px solid #efe1c4;text-align:center}
+.infocta b{display:block;font-family:'Hahmlet';font-size:13.5px;color:#31281d;font-weight:400;line-height:1.5}
+.infocta p{margin:5px 0 12px;font-size:11px;color:#8c7e68;line-height:1.65}
+
+.bgmcard{display:flex;align-items:center;gap:13px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.bgmcard .disc{position:relative;flex:0 0 50px;width:50px;height:50px;border-radius:50%;overflow:hidden;
+  background:radial-gradient(circle at 50% 50%,#2a2119 0 8%,#4a3a28 9% 30%,#241c15 31% 100%);
+  box-shadow:inset 0 0 0 1px rgba(226,189,116,.5);display:grid;place-items:center}
+.bgmcard .disc::after{content:'';position:absolute;inset:0;border-radius:50%;
+  background:repeating-radial-gradient(circle at 50% 50%,rgba(255,255,255,.06) 0 1px,transparent 1px 3px)}
+.bgmcard.playing .disc{animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bgmcard .binfo{flex:1;min-width:0}
+.bgmcard .bt{font-family:'Hahmlet';font-size:12.5px;color:#2f271e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bgmcard .bm{font-size:10px;color:#9a8a70;margin-top:1px}
+.bgmcard .bars{display:flex;align-items:flex-end;gap:2px;height:13px;margin-top:6px}
+.bgmcard .bars i{width:3px;background:#e6d6b6;border-radius:1px;height:30%}
+.bgmcard.playing .bars i{background:linear-gradient(#e2bd74,#b8873a);animation:bar .9s ease-in-out infinite}
+.bgmcard .bars i:nth-child(2n){animation-delay:.12s}
+.bgmcard .bars i:nth-child(3n){animation-delay:.24s}
+@keyframes bar{0%,100%{height:22%}50%{height:100%}}
+.bgmcard .pbtn{flex:0 0 38px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(160deg,#d9b06a,#b8873a 62%,#a2732c);color:#fff;box-shadow:0 4px 10px -3px rgba(150,110,40,.6)}
+.bgmcard .pbtn svg{width:15px;height:15px}
+
+.foot{background:var(--ivory);border-top:1px solid #ece1cd;padding:22px 18px 26px;text-align:center}
+.foot .mk{font-family:'Hahmlet';font-size:10.5px;letter-spacing:.3em;color:#b0966a;text-indent:.3em}
+.foot p{font-size:10px;color:#9d8f78;line-height:1.75;margin:7px 0 0}
+
+.homebar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:8px;padding:9px 12px calc(9px + var(--safe));
+  background:rgba(255,255,255,.96);border-top:1px solid #efe8db;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.homebar .btn-line{flex:1;height:44px}
+.homebar .btn-gold{flex:1.35;height:44px}
+
+/* ===================== WEBTOON VIEWER ===================== */
+.viewer{position:fixed;inset:0;z-index:120;display:flex;flex-direction:column;background:#0b0f16;
+  transform:translateY(100%);transition:transform .34s cubic-bezier(.22,.9,.25,1);visibility:hidden}
+.viewer.open{transform:translateY(0);visibility:visible}
+.viewer .vtop{position:relative;flex:0 0 auto;z-index:20;background:rgba(12,16,23,.92);color:#f2ece1;
+  border-bottom:1px solid rgba(255,255,255,.08);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.viewer .vtop .in{display:flex;align-items:center;gap:6px;height:var(--barh);padding:0 6px 0 4px;max-width:900px;margin:0 auto}
+.viewer .vtop .iconbtn{color:#e8e0d2}
+.viewer .vtop .iconbtn:active{background:rgba(255,255,255,.08)}
+.vtop .vtitle{flex:1;min-width:0;text-align:center}
+.vtop .vtitle b{display:block;font-size:12.5px;font-weight:700;letter-spacing:-.02em;color:#f6f0e5;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vtop .vtitle span{display:block;font-size:9.5px;color:#a49a8a;letter-spacing:.02em}
+.vprog{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,#e7c37c,#c79a45);
+  transition:width .08s linear;z-index:21}
+.vscroll{flex:1 1 auto;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;background:#0b0f16;
+  transition:background-color .55s ease}
+.vcanvas{max-width:820px;margin:0 auto;min-height:100%;background:#fff}
+
+/* --- prologue head --- */
+.vcanvas .ephead{display:flex;align-items:center;flex-direction:column;padding:26px 20px 20px;text-align:center;background:#fff}
+.ephead .no{font-family:'Hahmlet';font-size:9.5px;letter-spacing:.36em;color:#b09566;text-indent:.36em}
+.ephead .nm{font-family:'Hahmlet';font-size:16px;color:#2f281f;letter-spacing:-.01em;margin-top:2px}
+.ephead .nm em{font-style:normal;color:#a87f36}
+.ephead .rule{width:150px;display:block;margin:8px auto 0;opacity:.9}
+.ephead .epmeta{font-size:9.5px;color:#a99a83;letter-spacing:.04em;margin-top:6px}
+
+/* --- scenes: the canvas colour travels with the story --- */
+.scene{position:relative;display:flow-root;isolation:isolate;
+  background:linear-gradient(180deg,
+    var(--prev,var(--c1)) 0,
+    var(--c1) var(--fade,170px),
+    var(--c2) calc(100% - var(--fade,170px)),
+    var(--end,var(--c2)) 100%)}
+.scene.first{--fade:90px}
+.scene.dark{color:#efe6d8}
+.actmark{position:absolute;left:0;right:0;top:10px;display:flex;align-items:center;justify-content:center;gap:10px;margin:0;padding:0 20px;z-index:4}
+.actmark::before,.actmark::after{content:'';width:24px;height:1px;background:rgba(150,130,95,.55)}
+.actmark span{font-family:'Hahmlet';font-size:10px;letter-spacing:.3em;color:#b08d55;text-indent:.3em;white-space:nowrap}
+.scene.dark .actmark span{color:#d7bd8d}
+.row.first .actmark span{color:#a98a52}
+.row.first .actmark::before,.row.first .actmark::after{background:rgba(169,138,82,.45)}
+.scene.dark .actmark::before,.scene.dark .actmark::after{background:rgba(215,189,141,.45)}
+
+/* --- rows & frames --- */
+.cuts{position:relative;overflow-x:clip}
+.row{position:relative;display:flex;align-items:center;justify-content:center;
+  padding-top:var(--gap,80px);
+  background:linear-gradient(180deg,var(--p,#12141a) 0,var(--b,#12141a) var(--gap,80px))}
+.row.first{padding-top:26px;background:linear-gradient(180deg,#fff 0,var(--b) 26px)}
+.row.al-l{justify-content:flex-start;padding-left:5%}
+.row.al-r{justify-content:flex-end;padding-right:5%}
+.frame{position:relative;width:var(--cw,100%);max-width:100%;margin:0;overflow:hidden;
+  transform:rotate(var(--tilt,0deg))}
+.frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%)}
+.frame::after{content:'';position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 26px rgba(20,14,8,.16)}
+/* rim */
+.p-frame .frame{background:#efe9dd;border:1.5px solid #221b14;box-shadow:0 14px 34px -22px rgba(0,0,0,.55)}
+/* melts: the picture dissolves into the scene colour */
+.p-melt .frame,.p-melt-t .frame,.p-melt-b .frame{background:transparent}
+.p-melt .frame img{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 11%,#000 89%,transparent 100%);
+  mask-image:linear-gradient(180deg,transparent 0,#000 11%,#000 89%,transparent 100%)}
+.p-melt-t .frame img{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 13%,#000 100%);
+  mask-image:linear-gradient(180deg,transparent 0,#000 13%,#000 100%)}
+.p-melt-b .frame img{-webkit-mask-image:linear-gradient(180deg,#000 0,#000 87%,transparent 100%);
+  mask-image:linear-gradient(180deg,#000 0,#000 87%,transparent 100%)}
+.p-melt .frame::after,.p-melt-t .frame::after,.p-melt-b .frame::after{display:none}
+/* diagonals */
+.p-diag-t .frame,.p-diag-b .frame{background:transparent;filter:drop-shadow(0 16px 26px rgba(0,0,0,.45))}
+.p-diag-t .frame{clip-path:polygon(0 8%,100% 0,100% 100%,0 100%)}
+.p-diag-b .frame{clip-path:polygon(0 0,100% 0,100% 92%,0 100%)}
+.p-diag-t .frame::after,.p-diag-b .frame::after{display:none}
+/* awakening glow */
+.row.glow .frame::before{content:'';position:absolute;inset:-30%;z-index:2;pointer-events:none;
+  background:radial-gradient(50% 50% at 50% 45%,rgba(255,214,120,.35),rgba(255,214,120,0) 70%);
+  mix-blend-mode:screen}
+.row.glow .frame{box-shadow:0 0 60px -10px rgba(226,178,75,.55),0 14px 34px -22px rgba(0,0,0,.6)}
+
+/* --- overlays --- */
+.ov{position:absolute;left:var(--x,50%);top:var(--y,50%);z-index:6;width:var(--w,50%);
+  transform:translate(-50%,-50%) rotate(var(--rot,0deg)) scale(var(--sc,1));
+  transition:opacity .5s ease,transform .55s cubic-bezier(.2,.85,.3,1)}
+html.anim .ov{opacity:0;--sc:.9}
+html.anim .ov.in{opacity:1;--sc:1}
+.say{width:var(--w,50%)}
+.say svg.say-art{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.32))}
+.say p{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:12% 16%;
+  font-size:clamp(12px,3.4vw,14.5px);line-height:1.48;letter-spacing:-.02em;color:#141110;font-weight:500;text-align:center}
+.say.small p{font-size:clamp(11px,3.05vw,13px)}
+.narr{background:#fffdf5;border:1.6px solid #241c15;border-radius:2px;
+  padding:clamp(6px,2vw,10px) clamp(9px,3vw,13px);font-family:'Hahmlet';
+  font-size:clamp(11px,3.05vw,13px);line-height:1.62;letter-spacing:-.01em;color:#221b14;text-align:left;
+  box-shadow:3px 3px 0 rgba(36,28,21,.12)}
+.narr p{margin:0}
+.narr.dark{background:rgba(22,17,12,.82);border-color:#0e0a07;color:#f7eddd;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+.burst{}
+.burst svg{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.burst p{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:0 12%;
+  font-size:clamp(12px,3.4vw,14.5px);line-height:1.45;letter-spacing:-.02em;font-weight:600;text-align:center;
+  color:#141110;transform:rotate(-2deg)}
+.sfx{display:block;overflow:visible;pointer-events:none;filter:drop-shadow(0 4px 6px rgba(0,0,0,.28))}
+.sfx text{font-family:'Black Han Sans';font-size:84px;letter-spacing:-.02em}
+
+/* --- end of episode --- */
+.epfin{position:relative;padding:98px 20px 30px;text-align:center;background:#fff}
+.epfin::before{content:'';position:absolute;left:0;right:0;top:0;height:112px;
+  background:linear-gradient(180deg,var(--tail,#12141a) 0,#fff 100%);pointer-events:none}
+.epfin .fin{position:relative;display:inline-block;font-family:'Hahmlet';font-size:11px;letter-spacing:.4em;
+  color:#a58a5c;text-indent:.4em}
+.epfin .fin::before,.epfin .fin::after{content:'';position:absolute;top:50%;width:30px;height:1px;background:#e0cfa8}
+.epfin .fin::before{right:calc(100% + 10px)}
+.epfin .fin::after{left:calc(100% + 10px)}
+.epfin h3{font-family:'Hahmlet';font-size:15px;font-weight:400;color:#332b21;margin:11px 0 5px;letter-spacing:-.01em}
+.epfin h3 em{font-style:normal;color:#a87f36}
+.epfin .sub{font-size:11.5px;color:#8b7f6b;margin:0 0 16px;line-height:1.7}
+.epnav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
+.btn-ghost{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 15px;border-radius:8px;
+  border:1px solid #e2d6bf;background:#fff;color:#5c5140;font-size:12px;font-weight:600}
+.btn-ghost svg{width:13px;height:13px;color:#b8873a}
+.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px;text-align:left}
+.route{position:relative;display:block;background:#fff;border:1px solid #ecdfc7;border-radius:10px;overflow:hidden;
+  box-shadow:0 8px 16px -14px rgba(90,66,30,.5)}
+.route .thumb{position:relative;aspect-ratio:3/3.4;overflow:hidden;background:#f2ece1}
+.route .thumb img{width:100%;height:100%;object-fit:cover;object-position:50% 16%}
+.route .thumb::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 44%,rgba(28,20,12,.66))}
+.route .age{position:absolute;left:6px;top:6px;z-index:2;font-family:'Hahmlet';font-size:9px;color:#fff;
+  background:rgba(30,22,14,.55);border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:0 6px}
+.route .cap{position:absolute;left:7px;right:7px;bottom:6px;z-index:2;color:#fff}
+.route .cap b{display:block;font-family:'Hahmlet';font-size:11px;line-height:1.3}
+.route .cap span{font-size:8.5px;opacity:.85;display:block;line-height:1.3}
+.route .go{display:flex;align-items:center;justify-content:space-between;padding:6px 7px;font-size:9.5px;color:#8a7350;background:#fffdf8}
+.route .go svg{width:10px;height:10px}
+.routec{font-family:'Hahmlet';font-size:11px;color:#8b7f6b;margin:26px 0 0;text-align:center}
+
+/* --- bottom nav --- */
+.vnav{flex:0 0 auto;display:flex;align-items:stretch;background:rgba(12,16,23,.96);color:#e7dfd2;
+  border-top:1px solid rgba(255,255,255,.08);padding-bottom:var(--safe);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.vnav button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  padding:8px 2px 7px;font-size:9.5px;letter-spacing:-.01em;min-width:0;color:#cfc6b6}
+.vnav button svg{width:19px;height:19px}
+.vnav button:disabled,.vnav button[aria-disabled="true"]{opacity:.36}
+.vnav .play{flex:1.25;color:#f0d9a8}
+.vnav .play svg{color:#d9b271}
+
+/* ===================== sheets ===================== */
+.scrim{position:fixed;inset:0;background:rgba(14,10,6,.5);opacity:0;pointer-events:none;transition:opacity .28s;z-index:200}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:201;background:#fffdf8;border-radius:16px 16px 0 0;
+  transform:translateY(102%);transition:transform .32s cubic-bezier(.2,.9,.25,1);
+  max-height:84vh;overflow:auto;-webkit-overflow-scrolling:touch;padding:8px 0 calc(14px + var(--safe));
+  box-shadow:0 -10px 40px -12px rgba(40,28,14,.45)}
+.open .scrim{opacity:1;pointer-events:auto}
+.open .sheet{transform:translateY(0)}
+.sheet .grip{width:38px;height:4px;border-radius:2px;background:#e3d7bf;margin:6px auto 10px}
+.sheet h4{font-family:'Hahmlet';font-size:13px;font-weight:400;color:#332b21;margin:0;padding:2px 18px 10px;
+  display:flex;align-items:center;justify-content:space-between;letter-spacing:.02em}
+.sheet h4 .x{width:28px;height:28px;display:grid;place-items:center;border-radius:50%;color:#8b7f6b}
+.sheet .list{padding:0 10px}
+.sheet .item{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:11px 9px;border-radius:9px}
+.sheet .item:active{background:#f6efe2}
+.sheet .item b{font-size:12px;font-weight:700;color:#2f2820;flex:0 0 3.6em}
+.sheet .item span{font-family:'Hahmlet';font-size:12px;color:#6d614f;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sheet .item i{font-size:9.5px;color:#b3a084;font-style:normal;white-space:nowrap}
+.sheet .item.on{background:#fbf2df}
+.sheet .item.on b{color:#a3732a}
+.sheet .item.soon b,.sheet .item.soon span{color:#a99e8d}
+.sheet .sep{height:1px;background:#f0e6d3;margin:8px 12px}
+.sheet .minihead{font-family:'Hahmlet';font-size:10px;letter-spacing:.2em;color:#b09a6c;margin:6px 19px 4px}
+.sheet .doc{padding:4px 18px 18px;font-size:12.5px;line-height:1.75;color:#4c4338;font-family:'Hahmlet'}
+.sheet .doc p{margin:0 0 10px}
+.sheet .doc .q{background:#fdf6e6;border-left:2px solid #dcc08a;padding:8px 10px;color:#6b5a3c;font-size:11.5px}
+
+/* ===================== wide ===================== */
+@media(min-width:520px){
+  .cast{grid-template-columns:repeat(3,1fr)}
+  .facts{grid-template-columns:1fr 1fr;gap:7px 16px}
+  .chat{flex-basis:56%}
+}
+@media(min-width:900px){
+  :root{--barh:58px}
+  body{padding-bottom:0}
+  .hero{display:flex;align-items:center;gap:40px;text-align:left;padding:44px 48px 38px;max-width:1000px;margin:0 auto}
+  .cover{width:270px;flex:0 0 270px;margin:0}
+  .herotx{margin-top:0;flex:1}
+  .htitle{font-size:34px;line-height:1.34}
+  .hmeta{justify-content:flex-start}
+  .tagline{margin-left:0;margin-right:0;max-width:26em}
+  .hact{flex-direction:row;margin-left:0;margin-right:0;max-width:none}
+  .hact .btn-gold{flex:1.4}
+  .hact .btn-line{flex:1}
+  .tabs{max-width:1000px;margin:0 auto}
+  .tabs button{flex:0 0 160px;height:50px}
+  .pane{max-width:1000px;margin:0 auto}
+  .eprow,.eplhead,.sec,.infocta{padding-left:48px;padding-right:48px}
+  .epnotice{margin-left:48px;margin-right:48px}
+  .chatwrap{padding-left:48px;padding-right:48px;margin:0}
+  .chat{flex-basis:31%}
+  .homebar{display:none}
+  .vbar-in{padding:0 18px}
+  .viewer .vtop .in{padding:0 18px}
+  .vcanvas{box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+}
+
+/* unrevealed character tile */
+.card .ph.veil{background:radial-gradient(circle at 50% 34%,#4a3720 0%,#2a1e12 46%,#14100a 100%);
+  display:grid;place-items:center}
+.card .ph.veil::after{background:linear-gradient(180deg,rgba(0,0,0,0) 58%,rgba(0,0,0,.55))}
+.card .ph.veil .fan{width:52%;height:auto;opacity:.55}
+.card .ph.veil .vt{position:absolute;left:0;right:0;top:56%;text-align:center;z-index:2;
+  font-family:'Hahmlet';font-size:8.5px;letter-spacing:.08em;color:#c9ab79;line-height:1.4}
+
+/* ---------------- character filters / detail ---------------- */
+.filters{display:flex;gap:6px;overflow-x:auto;padding:0 0 10px;scrollbar-width:none;margin:0 -2px}
+.filters::-webkit-scrollbar{display:none}
+.fbtn{flex:0 0 auto;font-size:11.5px;padding:6px 12px;border-radius:999px;border:1px solid #e6dcc9;background:#fff;
+  color:#6f6555;letter-spacing:-.01em;transition:.16s}
+.fbtn.on{background:linear-gradient(170deg,#f4e3bd,#e7cf9c);border-color:#dcc08a;color:#7a5a1f;font-weight:700}
+.search{display:flex;align-items:center;gap:7px;background:#f7f3ea;border:1px solid #ece2cf;border-radius:9px;
+  padding:8px 11px;margin-bottom:12px}
+.search svg{width:15px;height:15px;color:#a2947c;flex:0 0 auto}
+.search input{flex:1;border:0;background:none;font-size:12.5px;color:#2d2720;outline:none;min-width:0;
+  font-family:inherit;-webkit-appearance:none;appearance:none}
+.search input::placeholder{color:#b3a894}
+.card{position:relative}
+.card.hide{display:none}
+.plus{position:absolute;right:7px;top:7px;z-index:4;width:24px;height:24px;border-radius:50%;
+  background:rgba(255,253,246,.94);border:1px solid #e6d3a9;color:#a3732a;font-size:15px;line-height:1;
+  display:grid;place-items:center;box-shadow:0 2px 6px rgba(60,40,10,.28);padding-bottom:1px}
+.plus:active{transform:scale(.94)}
+.castempty{text-align:center;font-size:12px;color:#a2947c;padding:18px 0}
+.wlink{display:inline-flex;align-items:center;gap:4px;margin-top:7px;font-size:10.5px;color:#a3732a;
+  font-weight:600;letter-spacing:-.01em}
+.chhead{display:flex;gap:11px;align-items:center;margin-bottom:13px}
+.chhead img{width:54px;height:54px;border-radius:11px;object-fit:cover;object-position:50% 14%;flex:0 0 auto}
+.chhead .ph2{width:54px;height:54px;border-radius:11px;flex:0 0 auto;display:grid;place-items:center;
+  background:radial-gradient(circle at 50% 40%,#4a3720,#171009)}
+.chhead .ph2 svg{width:34px;height:auto;opacity:.7}
+.chhead b{display:block;font-family:'Hahmlet';font-size:14.5px;color:#2c251d;letter-spacing:.01em}
+.chhead span{display:block;font-size:11px;color:#a3906c}
+.chmeta{display:grid;gap:6px;margin:0 0 12px}
+.chmeta div{display:flex;gap:8px;font-size:11.5px;line-height:1.5}
+.chmeta dt{flex:0 0 2.9em;color:#a3906c;font-family:'Hahmlet';font-size:10.5px;padding-top:1px}
+.chmeta dd{margin:0;color:#4f463b}
+.chq{background:#fdf6e6;border-left:2px solid #dcc08a;padding:9px 11px;color:#6b5a3c;font-size:12px;
+  font-family:'Hahmlet';line-height:1.65;margin:0 0 12px}
+
+/* ---------------- places (accordion) ---------------- */
+.accbtn{display:flex;align-items:center;gap:9px;width:100%;margin-bottom:12px;text-align:left}
+.accbtn .chev{margin-left:auto;color:#b09a6c;transition:transform .22s}
+.accbtn .chev svg{width:14px;height:14px;display:block}
+.accbtn[aria-expanded="false"] .chev{transform:rotate(-90deg)}
+.accbtn .cnt{font-size:10px;color:#b3a084;margin-left:2px}
+.places{display:grid;gap:8px;overflow:hidden}
+.places[hidden]{display:none}
+.place{display:flex;gap:11px;background:#fffdf8;border:1px solid #f0e6d4;border-radius:10px;padding:11px 12px}
+.pemblem{flex:0 0 34px;width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(160deg,#fdf4e4,#f3e3c6);color:#b08a4a;border:1px solid #f1e2c3}
+.pemblem svg{width:19px;height:19px}
+.ptx{flex:1;min-width:0}
+.ptx b{display:block;font-size:12.5px;color:#2b251e;letter-spacing:-.01em}
+.ptx p{margin:2px 0 0;font-size:11px;line-height:1.55;color:#7c7161}
+.pavatars{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pav{display:inline-flex;align-items:center;gap:4px;padding:2px 8px 2px 2px;border-radius:999px;background:#fff;
+  border:1px solid #eee2cd}
+.pav:active{background:#fbf4e6}
+.pav img{width:20px;height:20px;border-radius:50%;object-fit:cover;object-position:50% 16%;flex:0 0 auto}
+.pav span{font-size:9.5px;color:#6f6555;letter-spacing:-.01em}
+.pav.veil .vi{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;
+  background:radial-gradient(circle at 50% 40%,#4a3720,#171009);color:#d9bd8a}
+.pav.veil .vi svg{width:10px;height:10px}
+
+.factioncard{background:linear-gradient(170deg,#fffaf0,#fbf1dd);border:1px solid #efdfc0;border-radius:11px;
+  padding:12px 13px;margin-bottom:12px}
+.factioncard[hidden]{display:none}
+.factioncard .fc-h b{display:block;font-family:'Hahmlet';font-size:13px;color:#33291d;letter-spacing:.01em}
+.factioncard .fc-h span{display:block;font-size:10.5px;color:#8c7e68;margin-top:2px;line-height:1.5}
+.factioncard .fc-base{margin-top:7px;font-size:10px;color:#a3732a;letter-spacing:-.01em}
+.factioncard .pavatars{margin-top:9px}
+
+/* floating to-top */
+.totop{position:fixed;right:12px;bottom:calc(78px + var(--safe));z-index:135;width:38px;height:38px;border-radius:50%;
+  background:rgba(255,253,248,.96);border:1px solid #e9dcc4;color:#8a6c36;display:grid;place-items:center;
+  box-shadow:0 8px 20px -10px rgba(50,34,10,.55);opacity:0;pointer-events:none;transform:translateY(8px);
+  transition:opacity .22s,transform .22s;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.totop svg{width:16px;height:16px}
+.totop.show{opacity:1;pointer-events:auto;transform:none}
+.viewer.open ~ .totop{bottom:calc(74px + var(--safe))}
+@media(min-width:900px){.totop{bottom:24px;right:24px}}
+
+/* symbolic route tile (no art yet for that age) */
+.route .thumb.sym{background:linear-gradient(165deg,#2a2018 0%,#3b2c1c 45%,#241a10 100%);display:grid;place-items:center}
+.route .thumb.sym::after{background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(10,7,4,.72))}
+.route .thumb.sym .num{font-family:'Hahmlet';font-size:34px;line-height:1;color:#e2c48d;opacity:.9;
+  letter-spacing:.02em;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+
+.shout{}
+.shout svg{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.3))}
+.shout p{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:0 20% 6%;
+  font-size:clamp(12.5px,3.5vw,15px);line-height:1.45;letter-spacing:-.02em;font-weight:700;text-align:center;
+  color:#141110;transform:rotate(-1.5deg)}
+
+/* ---------------- notice (in-world announcement) ---------------- */
+.notice{position:relative;margin:16px 18px 0;padding:15px 16px 4px;border-radius:4px;
+  background:linear-gradient(180deg,#fffdf7,#fbf5e8);border:1px solid #e8d8b6;
+  box-shadow:0 1px 0 #fff inset,0 10px 24px -20px rgba(90,66,30,.9)}
+.notice::before,.notice::after{content:'';position:absolute;left:8px;right:8px;height:1px;background:linear-gradient(90deg,transparent,#dcc091,transparent)}
+.notice::before{top:5px}
+.notice::after{bottom:5px}
+.notice-head{display:flex;align-items:center;gap:9px}
+.notice-head .crest{flex:0 0 26px;width:26px;height:26px;display:grid;place-items:center;color:#b08a4a}
+.notice-head .crest svg{width:22px;height:22px}
+.notice-head .nk{font-family:'Hahmlet';font-size:9px;letter-spacing:.26em;color:#b08d4f;margin:0;text-indent:.26em}
+.notice-head h3{font-family:'Hahmlet';font-weight:400;font-size:13px;color:#33291d;margin:1px 0 0;letter-spacing:.01em}
+.notice-head .nacc{margin-left:auto;flex:0 0 auto;font-size:10.5px;color:#96712d;font-family:'Hahmlet';
+  border:1px solid #e6d3a9;border-radius:999px;padding:4px 10px;background:#fffdf8;display:inline-flex;
+  align-items:center;gap:4px}
+.notice-head .nacc svg{width:11px;height:11px;transition:transform .2s}
+.notice-head .nacc[aria-expanded="true"] svg{transform:rotate(180deg)}
+.notice-body{padding:12px 0 10px;font-family:'Hahmlet';font-size:11.5px;line-height:1.85;color:#4f4536}
+.notice-body[hidden]{display:none}
+.notice-body ul{list-style:none;margin:0;padding:0}
+.notice-body li{position:relative;padding-left:13px;margin-bottom:7px}
+.notice-body li::before{content:'';position:absolute;left:2px;top:.62em;width:4px;height:4px;
+  background:#c9a25f;transform:rotate(45deg)}
+.notice-body li b{color:#8a6425;font-weight:400}
+.notice-body .sign{display:flex;align-items:center;gap:7px;margin:10px 0 0;font-size:10px;color:#a08a63;
+  letter-spacing:.08em}
+.notice-body .sign::before{content:'';width:16px;height:1px;background:#dcc091}
+.notice-body .sign em{font-style:normal;color:#c2a373;border:1px solid #e6d3a9;border-radius:2px;
+  padding:0 4px;font-size:9px;letter-spacing:.06em}
+
+@media(min-width:900px){
+  .row::before{content:'';position:absolute;top:0;bottom:0;left:50%;width:100vw;
+    transform:translateX(-50%);z-index:0;pointer-events:none;
+    background:linear-gradient(180deg,var(--p,#12141a) 0,var(--b,#12141a) var(--gap,80px))}
+}
+
+/* ---------------- viewer title opening ---------------- */
+.wlogo{position:relative;overflow:hidden;padding:22px 16px 16px;text-align:center;
+  background:linear-gradient(180deg,#fffdf8 0%,#fff 70%)}
+.wlogo .castle{position:absolute;left:50%;top:2px;transform:translateX(-50%);width:min(560px,116%);opacity:.34;
+  z-index:0;pointer-events:none}
+.wlogo .wglow{position:absolute;left:50%;top:-70px;transform:translateX(-50%);width:min(520px,110%);height:290px;
+  background:radial-gradient(50% 50% at 50% 42%,rgba(233,198,126,.30),rgba(255,255,255,0) 72%);z-index:0}
+.wlogo>*{position:relative;z-index:1}
+.wlogo .orn-top{width:min(360px,86%);display:block;margin:0 auto -6px}
+.wtitle{font-family:'Black Han Sans',sans-serif;font-weight:400;margin:6px 0 0;line-height:1.12;letter-spacing:-.03em;transform:skewX(-3deg)}
+.wtitle span{display:block;position:relative;
+  background:linear-gradient(180deg,#b9853a 0%,#a2712a 42%,#7d551a 72%,#a97a2c 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-stroke:1.4px rgba(255,255,255,.92);
+  filter:drop-shadow(0 2px 3px rgba(90,60,10,.30))}
+.wtitle span::before{content:attr(data-t);position:absolute;left:0;right:0;top:0;
+  display:none}
+.wtitle span:first-child{font-size:clamp(23px,6.6vw,31px)}
+.wtitle span:last-child{font-size:clamp(28px,8.4vw,40px);margin-top:1px}
+.wep{font-family:'Hahmlet';font-size:10px;letter-spacing:.34em;color:#a98a52;margin:9px 0 0;text-indent:.34em}
+.wmeta{font-size:9.5px;color:#a99a83;letter-spacing:.04em;margin:4px 0 0}
+.wlogo .orn-bottom{width:min(260px,70%);display:block;margin:8px auto 0;opacity:.95}
+
+.eprow .th.sym{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  background:linear-gradient(160deg,#2a2118,#3a2d1f);border:1px solid #e6d7bd;color:#dfc28c}
+.eprow .th.sym svg{width:16px;height:16px;opacity:.9}
+.eprow .th.sym span{font-family:'Hahmlet';font-size:10px;letter-spacing:.04em;color:#ead4a8}
+</style>
+</head>
+<body>
+
+<header class="vbar" id="vbar">
+  <div class="vbar-in">
+    <div class="vb-key">
+      <div class="vb-title">황금안 아기님에서 대륙 거상까지</div>
+      <div class="vb-sub"><span>프롤로그 공개 중</span></div>
+    </div>
+    <button class="iconbtn bgmbtn" id="bgmBtn" aria-label="배경음악 켜기" aria-pressed="false">
+      <span class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.6"/><circle cx="16.5" cy="16" r="2.6"/></svg></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+    <button class="iconbtn" id="tocBtn" aria-label="메뉴"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h11"/></svg></button>
+  </div>
+</header>
+
+<main class="home" id="home">
+  <section class="hero">
+    <div class="cover">
+      <img src="img/06.jpg" alt="황금안 아기님에서 대륙 거상까지 표지" width="1024" height="1536">
+      
+    </div>
+    <div class="herotx">
+      <h1 class="htitle">황금안 아기님에서<br><em>대륙 거상까지</em></h1>
+      <div class="hmeta">
+        <span class="b">로맨스 판타지</span><i></i><span>성장 · 경영</span><i></i><span>프롤로그 공개</span>
+      </div>
+      <p class="tagline">“내가 먼저 쥐고 있다면,<br>다시는 아무것도 잃지 않아.”<br><span style="color:#8d8272">태어난 날부터 황금의 진가를 알아본 아기 공녀.</span></p>
+      <div class="hact">
+        <button class="btn-gold" data-open="pro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v18H6.5A2.5 2.5 0 0 1 4 18.5z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v18h5.5A2.5 2.5 0 0 0 20 18.5z"/></svg> 프롤로그 첫 화 보기</button>
+      </div>
+    </div>
+  </section>
+
+  <nav class="tabs" id="tabs" role="tablist">
+    <button class="on" data-tab="eps" role="tab" aria-selected="true">회차</button>
+    <button data-tab="info" role="tab" aria-selected="false">작품 정보</button>
+  </nav>
+
+  <section class="pane on" id="pane-eps">
+    <div class="eplhead"><b>전체 5화</b><span>프롤로그 공개 · 1~4화 준비 중</span></div>
+    <button class="eprow" data-open="pro">
+          <div class="th"><img src="img/01.jpg" alt="" loading="lazy"></div>
+          <div class="tx"><b>프롤로그<em>탄생과 비극</em></b>
+            <span>오늘 공개 · 폭풍우 치던 밤, 공작가의 창</span></div>
+          <span class="st open">공개</span>
+        </button><button class="eprow locked" data-soon="1화">
+          <div class="th sym"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg><span>1화</span></div>
+          <div class="tx"><b>1화<em>유년기의 장부</em></b>
+            <span>준비 중 · 아기 거상의 첫 장부</span></div>
+          <span class="st soon">준비 중</span>
+        </button><button class="eprow locked" data-soon="2화">
+          <div class="th sym"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg><span>2화</span></div>
+          <div class="tx"><b>2화<em>남부 별장의 상단</em></b>
+            <span>준비 중 · 열네 살, 첫 계약</span></div>
+          <span class="st soon">준비 중</span>
+        </button><button class="eprow locked" data-soon="3화">
+          <div class="th sym"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg><span>3화</span></div>
+          <div class="tx"><b>3화<em>스무 살의 연회장</em></b>
+            <span>준비 중 · 대계단 위의 대치</span></div>
+          <span class="st soon">준비 중</span>
+        </button><button class="eprow locked" data-soon="4화">
+          <div class="th sym"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg><span>4화</span></div>
+          <div class="tx"><b>4화<em>대륙의 거상</em></b>
+            <span>준비 중 · 장부를 다시 쓰는 여자</span></div>
+          <span class="st soon">준비 중</span>
+        </button>
+    <section class="notice">
+      <div class="notice-head">
+        <span class="crest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M12 3l2.4 4.2 4.8.7-3.5 3.4.8 4.8L12 13.9 7.5 16.1l.8-4.8L4.8 7.9l4.8-.7z"/><path d="M8 21h8"/></svg></span>
+        <div><p class="nk">NOTICE · 아스텔 상회 공고</p><h3>공고 제 12호 — 프롤로그 공개</h3></div>
+        <button class="nacc" id="noticeAcc" aria-expanded="false" aria-controls="noticeBody">
+          펼치기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+      </div>
+      <div class="notice-body" id="noticeBody" hidden>
+        <ul>
+          <li>프롤로그 <b>「탄생과 비극」</b>이 오늘 공개되었습니다.</li>
+          <li><b>1화 「유년기의 장부」</b> · <b>2화 「남부 별장의 상단」</b> · <b>3화 「스무 살의 연회장」</b> · <b>4화 「대륙의 거상」</b>이 순차 공개됩니다.</li>
+          <li>크랙 캐릭터톡 연동 — 1세 · 14세 · 20세 세 루트에서 리네로 직접 대화할 수 있습니다.</li>
+          <li>웹툰은 세로 스크롤, 배경음악은 상단 ♪ 버튼으로 재생됩니다.</li>
+        </ul>
+        <p class="sign">아스텔 상회 서기실</p>
+      </div>
+    </section>
+    <div class="routes" style="margin:16px 18px 0">
+      <button class="route" data-play="1세 유년기">
+        <div class="thumb"><img src="img/06.jpg" alt="" loading="lazy"><span class="age">1세</span>
+          <span class="cap"><b>유년기</b><span>아기 거상의 첫 장부</span></span></div>
+        <span class="go">톡 시작 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <button class="route" data-play="14세 별장·사업">
+        <div class="thumb sym"><span class="num">14</span><span class="age">14세</span>
+          <span class="cap"><b>별장·사업</b><span>열네 살, 첫 계약</span></span></div>
+        <span class="go">톡 시작 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <button class="route" data-play="20세 성인·첫날밤">
+        <div class="thumb sym"><span class="num">20</span><span class="age">20세</span>
+          <span class="cap"><b>성인</b><span>스무 살의 연회장</span></span></div>
+        <span class="go">톡 시작 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </button>
+    </div>
+  </section>
+
+  <section class="pane" id="pane-info">
+    <div class="sec about">
+      <div class="sechead"><span>STORY</span><h2>줄거리</h2><i></i></div>
+      <p><span class="accent">황금안.</span> 세상의 재화와 사람의 속내를 꿰뚫어 보는 신비한 눈.</p>
+      <p>태어난 날 어머니를 잃은 리네는 그 눈 하나로 공작가에서 살아남았다. 젖병 대신 금화를 쥔 아기, 여섯 살에 장부의 두께로 집안의 사정을 읽은 아이, 열네 살에 남부 별장에서 작은 상단을 세운 소녀.</p>
+      <p>스무 살이 된 리네는 정략혼으로 북부 대공가에 들어간다. 대륙의 장부를 다시 쓰려는 여자 앞에, 서로 다른 목적과 비밀을 품은 다섯 남자가 서 있다.</p>
+      <p>이야기는 리네의 선택으로 움직인다. 그 선택이 어디로 이어지는지는, 직접 플레이해서 확인해 보세요.</p>
+      <div class="tags">
+        <span class="tag">#황금안</span><span class="tag">#거상</span><span class="tag">#정략혼</span>
+        <span class="tag">#육성</span><span class="tag">#캐릭터톡</span><span class="tag">#북부대공</span>
+        <span class="tag">#로판</span>
+      </div>
+      <dl class="facts">
+        <div><dt>원작</dt><dd>크랙 《황금안 아기님에서 대륙 거상까지》</dd></div>
+        <div><dt>장르</dt><dd>로맨스 판타지 · 성장 · 경영</dd></div>
+        <div><dt>형식</dt><dd>크랙 인터랙티브 캐릭터톡</dd></div>
+        <div><dt>웹툰</dt><dd>프롤로그 공개 · 1~4화 순차 공개</dd></div>
+        <div><dt>시작 루트</dt><dd>1세 유년기 · 14세 별장·사업 · 20세 성인</dd></div>
+        <div><dt>이용 등급</dt><dd>전체 이용가</dd></div>
+      </dl>
+    </div>
+
+    <div class="sec" id="world">
+      <div class="sechead"><span>WORLD</span><h2>세계관</h2><i></i></div>
+      <div class="world"><div class="wcard"><span class="n">01</span><div><b>아스텔 제국</b><p>황실과 다섯 공가가 부와 명예로 서열을 가르는 나라. 가진 것이 곧 신분인 사회.</p><button class="wlink" data-filter="황실">황실 등장인물 보기 →</button></div></div><div class="wcard"><span class="n">02</span><div><b>공작가의 서재</b><p>리네가 자란 곳. 장부와 빚 문서, 그리고 어머니의 초상화가 함께 놓여 있다.</p><button class="wlink" data-filter="공작가">공작가 등장인물 보기 →</button></div></div><div class="wcard"><span class="n">03</span><div><b>북부 대공가</b><p>제국 최북단을 지키는 검의 가문. 겉치레가 아닌 실력으로 사람을 보는 유일한 곳.</p><button class="wlink" data-filter="상회·북부">상회·북부 등장인물 보기 →</button></div></div><div class="wcard"><span class="n">04</span><div><b>황금 상단과 은빛 마탑</b><p>리네가 이끄는 대륙 최대의 상단과, 세속을 초월한 마법사들이 머무는 탑.</p><button class="wlink" data-filter="상회·북부">상회·북부 등장인물 보기 →</button></div></div></div>
+    </div>
+
+    <div class="sec" id="places">
+      <button class="accbtn" id="placesAcc" aria-expanded="true" aria-controls="placesList">
+        <span class="sechead" style="margin:0;flex:1"><span>PLACES</span><h2>세계의 장소들</h2><i></i></span>
+        <span class="cnt">6곳</span>
+        <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+      </button>
+      <div class="places" id="placesList"><div class="place"><div class="pemblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M4 27V13l6-3v17M14 27V9l9-5 9 5v18M11 27h18M17 13h2M21 13h2M17 18h2M21 18h2"/></svg></div><div class="ptx"><b>공작가 대저택</b><p>장부와 빚 문서가 쌓인 서재, 초상화가 걸린 복도.</p><div class="pavatars"><button class="pav" data-char="rine" aria-label="리네 아스텔"><img src="img/ch-rine.jpg" alt=""><span>리네</span></button><button class="pav" data-char="edward" aria-label="에드워드 공작"><img src="img/ch-edward.jpg" alt=""><span>에드워드</span></button><button class="pav" data-char="lily" aria-label="릴리"><img src="img/ch-lily.jpg" alt=""><span>릴리</span></button><button class="pav" data-char="gabriel" aria-label="가브리엘"><img src="img/ch-gabriel.jpg" alt=""><span>가브리엘</span></button></div></div></div><div class="place"><div class="pemblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M16 27V15M16 15c0-4 3-7 7-7 0 4-3 7-7 7ZM16 15c0-4-3-7-7-7 0 4 3 7 7 7ZM16 22c0-3 2.5-5.5 5.5-5.5 0 3-2.5 5.5-5.5 5.5ZM16 22c0-3-2.5-5.5-5.5-5.5 0 3 2.5 5.5 5.5 5.5Z"/></svg></div><div class="ptx"><b>장미 정원</b><p>남부 별장의 테라스. 첫 계약이 오가던 자리.</p><div class="pavatars"><button class="pav" data-char="lily" aria-label="릴리"><img src="img/ch-lily.jpg" alt=""><span>릴리</span></button><button class="pav" data-char="leon" aria-label="레온"><img src="img/ch-leon.jpg" alt=""><span>레온</span></button><button class="pav" data-char="rine" aria-label="리네 아스텔"><img src="img/ch-rine.jpg" alt=""><span>리네</span></button></div></div></div><div class="place"><div class="pemblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="16" cy="16" r="9"/><path d="M16 11v10M13 13.5h6M13 18.5h6"/></svg></div><div class="ptx"><b>황금 상회</b><p>숫자로 말하는 사람들이 모이는 상단의 응접실.</p><div class="pavatars"><button class="pav" data-char="belloc" aria-label="벨로크"><img src="img/ch-belloc.jpg" alt=""><span>벨로크</span></button><button class="pav" data-char="rine" aria-label="리네 아스텔"><img src="img/ch-rine.jpg" alt=""><span>리네</span></button><button class="pav" data-char="lucian" aria-label="루시안"><img src="img/ch-lucian.jpg" alt=""><span>루시안</span></button></div></div></div><div class="place"><div class="pemblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 5v16M11 9h10M8 19c0 5 3.5 8 8 8s8-3 8-8"/><path d="M16 21l-5-4M16 21l5-4"/></svg></div><div class="ptx"><b>아스텔 항구</b><p>대륙의 물건이 처음 닿는 곳. 소문도 함께 들어온다.</p><div class="pavatars"><button class="pav" data-char="belloc" aria-label="벨로크"><img src="img/ch-belloc.jpg" alt=""><span>벨로크</span></button><button class="pav" data-char="kardan" aria-label="카르단"><img src="img/ch-kardan.jpg" alt=""><span>카르단</span></button></div></div></div><div class="place"><div class="pemblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M6 12l10-6 10 6-10 6z"/><path d="M10 15v7c0 2 3 3.5 6 3.5s6-1.5 6-3.5v-7"/></svg></div><div class="ptx"><b>제국 아카데미</b><p>황실과 공가의 자제들이 예법과 검을 배우는 곳.</p><div class="pavatars"><button class="pav" data-char="rael" aria-label="라엘"><img src="img/ch-rael.jpg" alt=""><span>라엘</span></button><button class="pav" data-char="leon" aria-label="레온"><img src="img/ch-leon.jpg" alt=""><span>레온</span></button><button class="pav" data-char="aria" aria-label="황녀 아리아"><img src="img/ch-aria.jpg" alt=""><span>아리아</span></button></div></div></div><div class="place"><div class="pemblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M4 27h24M7 27V14l4-5 4 5v13M17 27V14l4-5 4 5v13M13 8l3-4 3 4"/></svg></div><div class="ptx"><b>황궁</b><p>연회장과 대계단. 스무 살의 리네가 문을 연 곳.</p><div class="pavatars"><button class="pav" data-char="aria" aria-label="황녀 아리아"><img src="img/ch-aria.jpg" alt=""><span>아리아</span></button><button class="pav" data-char="rael" aria-label="라엘"><img src="img/ch-rael.jpg" alt=""><span>라엘</span></button><button class="pav" data-char="kardan" aria-label="카르단"><img src="img/ch-kardan.jpg" alt=""><span>카르단</span></button></div></div></div></div>
+    </div>
+
+    <div class="sec" id="cast">
+      <div class="sechead"><span>CHARACTER</span><h2>등장인물</h2><i></i></div>
+      <div class="filters" id="castFilters">
+        <button class="fbtn on" data-faction="all">전체</button><button class="fbtn" data-faction="공작가">공작가</button><button class="fbtn" data-faction="황실">황실</button><button class="fbtn" data-faction="상회·북부">상회·북부</button>
+      </div>
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+        <input id="castSearch" type="search" placeholder="이름으로 찾기" autocomplete="off" enterkeyhint="search">
+      </label>
+      <div class="factioncard" id="factionCard" hidden></div>
+      <div class="cast" id="castGrid"><article class="card" data-name="리네 아스텔" data-faction="공작가">
+        <div class="ph"><img src="img/ch-rine.jpg" alt="리네 아스텔" loading="lazy" width="480" height="640"><span class="role">주인공 · 상단주</span><span class="nm">리네 아스텔</span><button class="plus" data-char="rine" aria-label="리네 아스텔 상세 보기">+</button></div>
+        <div class="tx"><p>만물의 진가를 꿰뚫어 보는 황금안으로 태어난 소녀. 스무 살에 대륙의 장부를 다시 쓴다.</p><span class="look">순은빛 백금발 · 황금안 / 유년기 단발 → 성인기 롱 웨이브</span></div>
+      </article><article class="card" data-name="카르단" data-faction="상회·북부">
+        <div class="ph"><img src="img/ch-kardan.jpg" alt="카르단" loading="lazy" width="480" height="640"><span class="role">북부 대공</span><span class="nm">카르단</span><button class="plus" data-char="kardan" aria-label="카르단 상세 보기">+</button></div>
+        <div class="tx"><p>누구에게도 곁을 주지 않던 북부의 남자. 리네에게 처음 계약 이상의 거래를 건넨다.</p><span class="look">흑발 · 적안 · 검은 코트</span></div>
+      </article><article class="card" data-name="라엘" data-faction="황실">
+        <div class="ph"><img src="img/ch-rael.jpg" alt="라엘" loading="lazy" width="480" height="640"><span class="role">황태자</span><span class="nm">라엘</span><button class="plus" data-char="rael" aria-label="라엘 상세 보기">+</button></div>
+        <div class="tx"><p>예법보다 진심이 앞서는 후계자. 연회장에서 리네에게 먼저 말을 건다.</p><span class="look">선명한 금발 · 에메랄드 녹안</span></div>
+      </article><article class="card" data-name="레온" data-faction="공작가">
+        <div class="ph"><img src="img/ch-leon.jpg" alt="레온" loading="lazy" width="480" height="640"><span class="role">양동생</span><span class="nm">레온</span><button class="plus" data-char="leon" aria-label="레온 상세 보기">+</button></div>
+        <div class="tx"><p>리네의 장부를 가장 오래 옆에서 지켜본 사람.</p><span class="look">애시브라운 곱슬 · 호박색 눈</span></div>
+      </article><article class="card" data-name="벨로크" data-faction="상회·북부">
+        <div class="ph"><img src="img/ch-belloc.jpg" alt="벨로크" loading="lazy" width="480" height="640"><span class="role">황금 상단 대표</span><span class="nm">벨로크</span><button class="plus" data-char="belloc" aria-label="벨로크 상세 보기">+</button></div>
+        <div class="tx"><p>장부로 말하는 동업자. 숫자 앞에서만 솔직하다.</p><span class="look">다크 브라운 · 금안 · 금테 안경</span></div>
+      </article><article class="card" data-name="루시안" data-faction="상회·북부">
+        <div class="ph"><img src="img/ch-lucian.jpg" alt="루시안" loading="lazy" width="480" height="640"><span class="role">은빛 마탑주</span><span class="nm">루시안</span><button class="plus" data-char="lucian" aria-label="루시안 상세 보기">+</button></div>
+        <div class="tx"><p>세상의 이해타산에 물들지 않는 대마법사.</p><span class="look">남빛 장발 · 자안</span></div>
+      </article><article class="card" data-name="에드워드 공작" data-faction="공작가">
+        <div class="ph"><img src="img/ch-edward.jpg" alt="에드워드 공작" loading="lazy" width="480" height="640"><span class="role">아버지 · 공작</span><span class="nm">에드워드 공작</span><button class="plus" data-char="edward" aria-label="에드워드 공작 상세 보기">+</button></div>
+        <div class="tx"><p>딸에게 숫자를 가르친 사람. 서재의 장부가 그의 전부다.</p><span class="look">다크 실버 머리 · 황금안</span></div>
+      </article><article class="card" data-name="공작부인" data-faction="공작가">
+        <div class="ph"><img src="img/ch-mother.jpg" alt="공작부인" loading="lazy" width="480" height="640"><span class="role">어머니</span><span class="nm">공작부인</span><button class="plus" data-char="mother" aria-label="공작부인 상세 보기">+</button></div>
+        <div class="tx"><p>리네의 백금발과 황금안을 물려준 사람.</p><span class="look">은빛 백금발 · 보랏빛 눈</span></div>
+      </article><article class="card" data-name="릴리" data-faction="공작가">
+        <div class="ph"><img src="img/ch-lily.jpg" alt="릴리" loading="lazy" width="480" height="640"><span class="role">전용 하녀</span><span class="nm">릴리</span><button class="plus" data-char="lily" aria-label="릴리 상세 보기">+</button></div>
+        <div class="tx"><p>가장 가까운 자리에서 장부를 든 사람.</p><span class="look">연갈색 땋은 머리 · 맑은 연녹안</span></div>
+      </article><article class="card" data-name="황녀 아리아" data-faction="황실">
+        <div class="ph"><img src="img/ch-aria.jpg" alt="황녀 아리아" loading="lazy" width="480" height="640"><span class="role">황녀</span><span class="nm">황녀 아리아</span><button class="plus" data-char="aria" aria-label="황녀 아리아 상세 보기">+</button></div>
+        <div class="tx"><p>연회장에서 리네를 처음 견제한 사람. 부채 너머의 시선이 차갑다.</p><span class="look">찬란한 황금빛 금발 · 보랏빛 자안</span></div>
+      </article><article class="card" data-name="가브리엘" data-faction="공작가">
+        <div class="ph"><img src="img/ch-gabriel.jpg" alt="가브리엘" loading="lazy" width="480" height="640"><span class="role">수호기사</span><span class="nm">가브리엘</span><button class="plus" data-char="gabriel" aria-label="가브리엘 상세 보기">+</button></div>
+        <div class="tx"><p>어릴 때부터 리네 곁을 지킨 방패.</p><span class="look">적갈색 숏컷 · 회갈색 눈</span></div>
+      </article></div>
+      <p class="castempty" id="castEmpty" hidden>해당하는 인물이 없습니다.</p>
+    </div>
+
+    <div class="sec">
+      <div class="sechead"><span>CHARACTER TALK</span><h2>캐릭터톡 미리보기</h2><i></i></div>
+      <p style="font-size:11.5px;line-height:1.7;color:#7d715f;margin:-4px 0 10px">
+        크랙 캐릭터톡에서는 이 사람들이 리네에게 말을 걸어옵니다. 첫 대사의 말투만 미리 옮겨 봤습니다.
+      </p>
+    </div>
+    <div class="chatwrap"><article class="chat">
+          <div class="chead"><img src="img/ch-kardan.jpg" alt="" loading="lazy">
+            <div><b>카르단</b><span>북부 대공</span></div><span class="on">톡 가능</span></div>
+          <div class="bub"><div class="b them">네 목숨의 가치는 얼마지.</div><div class="b them">…직접 증명해 보겠나.</div><div class="b me">그런 걸 물어보는 사람은, 처음이에요.</div></div>
+          <div class="cfoot"><span>메시지를 입력하세요</span><button data-play="카르단">톡 시작</button></div>
+        </article><article class="chat">
+          <div class="chead"><img src="img/ch-rine.jpg" alt="" loading="lazy">
+            <div><b>리네 아스텔</b><span>주인공</span></div><span class="on">톡 가능</span></div>
+          <div class="bub"><div class="b them">이 조건에 못 하겠다면, 다른 상회로 가시죠.</div><div class="b them">…거래의 주도권은, 제가 쥡니다.</div><div class="b me">(스무 살이 방금 그 말을 했다.)</div></div>
+          <div class="cfoot"><span>메시지를 입력하세요</span><button data-play="리네 아스텔">톡 시작</button></div>
+        </article><article class="chat">
+          <div class="chead"><img src="img/ch-belloc.jpg" alt="" loading="lazy">
+            <div><b>벨로크</b><span>황금 상단 대표</span></div><span class="on">톡 가능</span></div>
+          <div class="bub"><div class="b them">이번 분기 장부, 눈으로만 봐도 이상한 곳이 보이십니까?</div><div class="b them">…역시, 상단주님이 맞습니다.</div><div class="b me">숫자는 거짓말을 안 하니까요.</div></div>
+          <div class="cfoot"><span>메시지를 입력하세요</span><button data-play="벨로크">톡 시작</button></div>
+        </article><article class="chat">
+          <div class="chead"><img src="img/ch-rael.jpg" alt="" loading="lazy">
+            <div><b>라엘</b><span>황태자</span></div><span class="on">톡 가능</span></div>
+          <div class="bub"><div class="b them">오늘 연회, 나랑 한 번만 춤춰 줄래?</div><div class="b them">…황태자로서가 아니라, 나로서 묻는 거야.</div><div class="b me">그런 말, 예법에 걸리지 않나요.</div></div>
+          <div class="cfoot"><span>메시지를 입력하세요</span><button data-play="라엘">톡 시작</button></div>
+        </article><article class="chat">
+          <div class="chead"><img src="img/ch-leon.jpg" alt="" loading="lazy">
+            <div><b>레온</b><span>양동생</span></div><span class="on">톡 가능</span></div>
+          <div class="bub"><div class="b them">누나, 나 이번엔 안 울었어.</div><div class="b them">…칭찬, 안 해줘?</div><div class="b me">잘했네. 근데 얼굴에 흙은 왜 묻었어?</div></div>
+          <div class="cfoot"><span>메시지를 입력하세요</span><button data-play="레온">톡 시작</button></div>
+        </article><article class="chat">
+          <div class="chead"><img src="img/ch-lucian.jpg" alt="" loading="lazy">
+            <div><b>루시안</b><span>은빛 마탑주</span></div><span class="on">톡 가능</span></div>
+          <div class="bub"><div class="b them">이 마탑의 문은, 아무에게나 열리지 않습니다.</div><div class="b them">…그대는, 예외지만.</div><div class="b me">예외엔 그만한 대가가 따르죠.</div></div>
+          <div class="cfoot"><span>메시지를 입력하세요</span><button data-play="루시안">톡 시작</button></div>
+        </article></div>
+
+    <div class="sec" id="bgm">
+      <div class="sechead"><span>SOUNDTRACK</span><h2>BGM</h2><i></i></div>
+      <div class="bgmcard" id="bgmCard">
+        <div class="disc" aria-hidden="true"></div>
+        <div class="binfo">
+          <div class="bt">프롤로그 — 비 오는 공작성</div>
+          <div class="bm">BGM 01 · 01:36 · 반복 재생</div>
+          <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <button class="pbtn" id="bgmBtn2" aria-label="배경음악 재생"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="mk">황금안 · 아스텔</div>
+    <p>《황금안 아기님에서 대륙 거상까지》</p>
+    <p style="font-size:9.5px;color:#b3a48b;margin-top:6px">아스텔 공작가 · 로맨스 판타지</p>
+  </footer>
+</main>
+
+<button class="totop" id="toTopFab" aria-label="맨 위로">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg>
+</button>
+
+<div class="homebar" id="homebar">
+  <button class="btn-line" data-play=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.4c0 3.6-3.6 6.5-8 6.5-1 0-2-.15-2.9-.43L5 20l.9-3.2C4.7 15.6 4 14 4 12.4 4 8.8 7.6 6 12 6s8 2.8 8 6.4Z"/></svg> 캐릭터톡</button>
+  <button class="btn-gold" data-open="pro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v18H6.5A2.5 2.5 0 0 1 4 18.5z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v18h5.5A2.5 2.5 0 0 0 20 18.5z"/></svg> 첫 화 보기</button>
+</div>
+
+<div class="viewer" id="viewer" aria-hidden="true">
+  <div class="vtop"><div class="in">
+    <button class="iconbtn" id="vBack" aria-label="작품 홈으로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="vtitle"><b id="vTitle">프롤로그 · 탄생과 비극</b><span id="vSub">탄생과 비극</span></div>
+    <button class="iconbtn bgmbtn" id="bgmBtn3" aria-label="배경음악 켜기">
+      <span class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.6"/><circle cx="16.5" cy="16" r="2.6"/></svg></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+    <button class="iconbtn" id="menuBtn2" aria-label="메뉴"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h11"/></svg></button>
+  </div>
+  <div class="vprog" id="vprog"></div>
+  </div>
+  <div class="vscroll" id="vscroll"><div class="vcanvas">
+  <div class="wlogo" id="act1">
+    <div class="castle"><svg class="orn-castle" viewBox="0 0 600 230" aria-hidden="true"><defs><linearGradient id="gCastle" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbefcf"/><stop offset="0.45" stop-color="#f3e0b4"/><stop offset="1" stop-color="#ecd49f"/></linearGradient></defs><path d="M 0 230 L 0 196 C 60 188 120 200 180 196 C 240 192 300 200 360 196 C 430 191 500 200 600 194 L 600 230 Z" fill="url(#gCastle)" stroke="none"/><path d="M 76.0 230 L 76.0 134 L 116.0 134 L 116.0 230 Z M 71.0 134 L 96 80 L 121.0 134 Z M 96 80 l 0 -12 l 9 4 l -9 4 Z" fill="url(#gCastle)" stroke="none"/><path d="M 486.0 230 L 486.0 138 L 526.0 138 L 526.0 230 Z M 481.0 138 L 506 86 L 531.0 138 Z M 506 86 l 0 -12 l 9 4 l -9 4 Z" fill="url(#gCastle)" stroke="none"/><path d="M 70 230 L 70 168 l 7 0 l 0 -8 l 9 0 l 0 8 l 8 0 l 0 -8 l 9 0 l 0 8 l 8 0 l 0 -8 l 9 0 l 0 8 l 8 0 l 0 -8 l 9 0 l 0 8 l 7 0 L 150 230 Z" fill="url(#gCastle)" stroke="none"/><path d="M 450 230 L 450 172 l 7 0 l 0 -8 l 9 0 l 0 8 l 8 0 l 0 -8 l 9 0 l 0 8 l 8 0 l 0 -8 l 9 0 l 0 8 l 8 0 l 0 -8 l 9 0 l 0 8 l 7 0 L 532 230 Z" fill="url(#gCastle)" stroke="none"/><path d="M 236 230 L 236 112 L 364 112 L 364 230 Z" fill="url(#gCastle)" stroke="none"/><path d="M 214 112 L 300 44 L 386 112 Z" fill="url(#gCastle)" stroke="none"/><path d="M 300 44 l 0 -16 l 12 5 l -12 5 Z" fill="url(#gCastle)" stroke="none"/><path d="M 287.0 230 L 287.0 98 L 313.0 98 L 313.0 230 Z M 282.0 98 L 300 34 L 318.0 98 Z M 300 34 l 0 -12 l 9 4 l -9 4 Z" fill="url(#gCastle)" stroke="none"/><path d="M 258 230 L 258 150 L 300 150 L 300 230 Z" fill="url(#gCastle)" stroke="none"/><path d="M 295 150 a 5 6 0 0 1 10 0 l 0 13 l -10 0 Z" fill="#ffffff" opacity=".72"/><path d="M 275 128 a 5 6 0 0 1 10 0 l 0 13 l -10 0 Z" fill="#ffffff" opacity=".72"/><path d="M 315 128 a 5 6 0 0 1 10 0 l 0 13 l -10 0 Z" fill="#ffffff" opacity=".72"/><path d="M 91 120 a 5 6 0 0 1 10 0 l 0 13 l -10 0 Z" fill="#ffffff" opacity=".72"/><path d="M 91 148 a 5 6 0 0 1 10 0 l 0 13 l -10 0 Z" fill="#ffffff" opacity=".72"/><path d="M 501 126 a 5 6 0 0 1 10 0 l 0 13 l -10 0 Z" fill="#ffffff" opacity=".72"/><path d="M 501 152 a 5 6 0 0 1 10 0 l 0 13 l -10 0 Z" fill="#ffffff" opacity=".72"/><path d="M 279 128 a 5 6 0 0 1 10 0 l 0 13 l -10 0 Z" fill="#e9b955" opacity=".9"/></svg></div>
+    <div class="wglow"></div>
+    <svg class="orn orn-top" viewBox="0 0 480 150" aria-hidden="true"><defs><linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7c684"/><stop offset="0.35" stop-color="#c9a24d"/><stop offset="0.62" stop-color="#a97b2e"/><stop offset="1" stop-color="#e3c07a"/></linearGradient></defs><path d="M 206 96 C 203.79 94.85 197.14 91.36 192.71 89.1 C 188.29 86.84 183.86 84.58 179.43 82.42 C 175 80.27 170.57 78.16 166.14 76.19 C 161.71 74.22 157.29 72.33 152.86 70.6 C 148.43 68.87 144 67.26 139.57 65.82 C 135.14 64.39 130.71 63.1 126.29 61.99 C 121.86 60.89 117.43 59.95 113 59.21 C 108.57 58.46 104.14 57.89 99.71 57.51 C 95.29 57.13 90.86 56.94 86.43 56.92 C 82 56.9 77.57 57.07 73.14 57.39 C 68.71 57.71 64.29 58.21 59.86 58.83 C 55.43 59.45 51 60.24 46.57 61.12 C 42.14 61.99 37.71 63.01 33.29 64.08 C 28.86 65.15 22.21 66.96 20 67.53" fill="none" stroke="url(#gGold)" stroke-width="2.6" stroke-linecap="round"/><path d="M 200 104 C 197.92 104.43 191.67 105.77 187.5 106.61 C 183.33 107.44 179.17 108.27 175 109 C 170.83 109.73 166.67 110.42 162.5 110.99 C 158.33 111.55 154.17 112.04 150 112.39 C 145.83 112.74 141.67 112.99 137.5 113.09 C 133.33 113.19 129.17 113.17 125 113 C 120.83 112.83 116.67 112.53 112.5 112.09 C 108.33 111.66 104.17 111.08 100 110.39 C 95.83 109.71 91.67 108.88 87.5 107.99 C 83.33 107.09 79.17 106.06 75 105 C 70.83 103.94 66.67 102.77 62.5 101.61 C 58.33 100.44 52.08 98.6 50 98" fill="none" stroke="url(#gGold)" stroke-width="1.5" opacity=".8" stroke-linecap="round"/><path d="M -0.41 27.4 C 1.2 27.27 6.11 26.3 9.21 26.63 C 12.32 26.97 15.52 27.99 18.22 29.41 C 20.91 30.83 23.45 32.91 25.38 35.18 C 27.31 37.44 28.86 40.24 29.8 42.99 C 30.73 45.73 31.13 48.83 30.98 51.65 C 30.84 54.48 30.08 57.42 28.93 59.92 C 27.78 62.43 26.04 64.82 24.1 66.67 C 22.16 68.52 19.72 70.05 17.3 71.02 C 14.89 71.99 12.13 72.5 9.6 72.51 C 7.07 72.52 4.4 71.98 2.12 71.08 C -0.17 70.18 -2.38 68.74 -4.12 67.1 C -5.85 65.47 -7.33 63.38 -8.3 61.28 C -9.28 59.19 -9.85 56.78 -9.98 54.55 C -10.11 52.31 -9.75 49.94 -9.07 47.89 C -8.38 45.84 -7.21 43.84 -5.86 42.24 C -4.51 40.65 -2.75 39.27 -0.97 38.33 C 0.81 37.39 2.89 36.79 4.82 36.58 C 6.75 36.37 8.82 36.58 10.61 37.08 C 12.41 37.59 14.18 38.52 15.6 39.61 C 17.03 40.7 18.27 42.16 19.15 43.64 C 20.03 45.12 20.61 46.86 20.86 48.49 C 21.11 50.12 21.01 51.87 20.65 53.41 C 20.29 54.94 19.58 56.45 18.71 57.68 C 17.85 58.91 16.68 59.99 15.48 60.77 C 14.28 61.54 12.19 62.07 11.53 62.33" fill="none" stroke="url(#gGold)" stroke-width="2.4" stroke-linecap="round"/><path d="M 75.43 100.76 C 76.1 101.44 77.93 103.73 79.43 104.81 C 80.93 105.88 82.7 106.72 84.43 107.22 C 86.16 107.73 88.06 107.92 89.82 107.82 C 91.58 107.71 93.39 107.27 94.97 106.6 C 96.55 105.93 98.07 104.93 99.3 103.8 C 100.53 102.68 101.6 101.26 102.37 99.83 C 103.13 98.39 103.65 96.74 103.88 95.18 C 104.11 93.61 104.05 91.93 103.75 90.42 C 103.46 88.91 102.86 87.39 102.09 86.11 C 101.32 84.82 100.28 83.63 99.16 82.7 C 98.04 81.77 96.7 81.02 95.38 80.54 C 94.05 80.05 92.58 79.8 91.22 79.79 C 89.85 79.78 88.43 80.03 87.18 80.47 C 85.93 80.9 84.71 81.59 83.72 82.39 C 82.72 83.2 81.84 84.22 81.19 85.27 C 80.54 86.33 80.08 87.54 79.83 88.71 C 79.58 89.88 79.55 91.13 79.71 92.27 C 79.86 93.41 80.25 94.56 80.75 95.54 C 81.26 96.52 81.98 97.44 82.76 98.16 C 83.54 98.88 84.48 99.48 85.42 99.88 C 86.36 100.28 87.4 100.51 88.38 100.57 C 89.35 100.62 90.37 100.49 91.26 100.23 C 92.15 99.96 93.02 99.52 93.74 98.99 C 94.46 98.47 95.09 97.78 95.56 97.08 C 96.04 96.38 96.41 95.17 96.57 94.79" fill="none" stroke="url(#gGold)" stroke-width="1.8" stroke-linecap="round"/><path d="M 176.24 80.88 C 166.83 75.78 169.3 65.36 169.3 65.36 C 178.7 70.47 177.86 71.77 176.24 80.88 Z" fill="url(#gGold)" opacity=".9"/><path d="M 142.76 66.89 C 130.31 68.06 125.71 56.43 125.71 56.43 C 138.15 55.27 138.22 57.07 142.76 66.89 Z" fill="url(#gGold)" opacity=".9"/><path d="M 109.28 58.62 C 102.27 52.51 105.99 43.98 105.99 43.98 C 113 50.1 112.09 51.07 109.28 58.62 Z" fill="url(#gGold)" opacity=".9"/><path d="M 75.8 57.22 C 65.67 60.17 59.83 51.39 59.83 51.39 C 69.96 48.43 70.33 49.9 75.8 57.22 Z" fill="url(#gGold)" opacity=".9"/><path d="M 46.04 61.22 C 39.67 57.26 41.69 50.04 41.69 50.04 C 48.06 54 47.44 54.88 46.04 61.22 Z" fill="url(#gGold)" opacity=".9"/><circle cx="44" cy="118" r="2.0" fill="url(#gGold)"/><circle cx="90" cy="126" r="1.6" fill="url(#gGold)"/><circle cx="130" cy="124" r="1.2" fill="url(#gGold)"/><path d="M 274 96 C 276.21 94.85 282.86 91.36 287.29 89.1 C 291.71 86.84 296.14 84.58 300.57 82.42 C 305 80.27 309.43 78.16 313.86 76.19 C 318.29 74.22 322.71 72.33 327.14 70.6 C 331.57 68.87 336 67.26 340.43 65.82 C 344.86 64.39 349.29 63.1 353.71 61.99 C 358.14 60.89 362.57 59.95 367 59.21 C 371.43 58.46 375.86 57.89 380.29 57.51 C 384.71 57.13 389.14 56.94 393.57 56.92 C 398 56.9 402.43 57.07 406.86 57.39 C 411.29 57.71 415.71 58.21 420.14 58.83 C 424.57 59.45 429 60.24 433.43 61.12 C 437.86 61.99 442.29 63.01 446.71 64.08 C 451.14 65.15 457.79 66.96 460 67.53" fill="none" stroke="url(#gGold)" stroke-width="2.6" stroke-linecap="round"/><path d="M 280 104 C 282.08 104.43 288.33 105.77 292.5 106.61 C 296.67 107.44 300.83 108.27 305 109 C 309.17 109.73 313.33 110.42 317.5 110.99 C 321.67 111.55 325.83 112.04 330 112.39 C 334.17 112.74 338.33 112.99 342.5 113.09 C 346.67 113.19 350.83 113.17 355 113 C 359.17 112.83 363.33 112.53 367.5 112.09 C 371.67 111.66 375.83 111.08 380 110.39 C 384.17 109.71 388.33 108.88 392.5 107.99 C 396.67 107.09 400.83 106.06 405 105 C 409.17 103.94 413.33 102.77 417.5 101.61 C 421.67 100.44 427.92 98.6 430 98" fill="none" stroke="url(#gGold)" stroke-width="1.5" opacity=".8" stroke-linecap="round"/><path d="M 463.59 76.6 C 465.2 76.73 470.11 77.7 473.21 77.37 C 476.32 77.03 479.52 76.01 482.22 74.59 C 484.91 73.17 487.45 71.09 489.38 68.82 C 491.31 66.56 492.86 63.76 493.8 61.01 C 494.73 58.27 495.13 55.17 494.98 52.35 C 494.84 49.52 494.08 46.58 492.93 44.08 C 491.78 41.57 490.04 39.18 488.1 37.33 C 486.16 35.48 483.72 33.95 481.3 32.98 C 478.89 32.01 476.13 31.5 473.6 31.49 C 471.07 31.48 468.4 32.02 466.12 32.92 C 463.83 33.82 461.62 35.26 459.88 36.9 C 458.15 38.53 456.67 40.62 455.7 42.72 C 454.72 44.81 454.15 47.22 454.02 49.45 C 453.89 51.69 454.25 54.06 454.93 56.11 C 455.62 58.16 456.79 60.16 458.14 61.76 C 459.49 63.35 461.25 64.73 463.03 65.67 C 464.81 66.61 466.89 67.21 468.82 67.42 C 470.75 67.63 472.82 67.42 474.61 66.92 C 476.41 66.41 478.18 65.48 479.6 64.39 C 481.03 63.3 482.27 61.84 483.15 60.36 C 484.03 58.88 484.61 57.14 484.86 55.51 C 485.11 53.88 485.01 52.13 484.65 50.59 C 484.29 49.06 483.58 47.55 482.71 46.32 C 481.85 45.09 480.68 44.01 479.48 43.23 C 478.28 42.46 476.19 41.93 475.53 41.67" fill="none" stroke="url(#gGold)" stroke-width="2.4" stroke-linecap="round"/><path d="M 375.43 100.76 C 375.15 99.86 373.98 97.17 373.73 95.34 C 373.48 93.51 373.57 91.55 373.94 89.79 C 374.31 88.02 375.03 86.25 375.94 84.75 C 376.86 83.25 378.1 81.85 379.43 80.77 C 380.76 79.69 382.35 78.81 383.93 78.25 C 385.5 77.69 387.25 77.41 388.88 77.41 C 390.51 77.41 392.2 77.72 393.7 78.25 C 395.19 78.78 396.64 79.62 397.84 80.59 C 399.04 81.56 400.09 82.8 400.87 84.08 C 401.65 85.36 402.21 86.84 402.51 88.26 C 402.81 89.69 402.84 91.22 402.65 92.62 C 402.45 94.02 401.98 95.43 401.35 96.64 C 400.72 97.86 399.83 99 398.87 99.9 C 397.9 100.8 396.72 101.55 395.54 102.05 C 394.37 102.56 393.05 102.85 391.82 102.93 C 390.58 103.01 389.29 102.86 388.14 102.53 C 387 102.2 385.87 101.63 384.94 100.96 C 384 100.3 383.17 99.42 382.54 98.51 C 381.91 97.6 381.44 96.54 381.17 95.51 C 380.89 94.48 380.81 93.37 380.89 92.35 C 380.98 91.34 381.27 90.31 381.67 89.42 C 382.08 88.53 382.67 87.7 383.32 87.03 C 383.97 86.36 384.78 85.81 385.58 85.42 C 386.38 85.03 387.28 84.79 388.12 84.7 C 388.96 84.62 390.2 84.86 390.62 84.89" fill="none" stroke="url(#gGold)" stroke-width="1.8" stroke-linecap="round"/><path d="M 303.76 80.88 C 301.3 70.47 310.7 65.36 310.7 65.36 C 313.17 75.78 311.63 76.02 303.76 80.88 Z" fill="url(#gGold)" opacity=".9"/><path d="M 337.24 66.89 C 341.85 55.27 354.29 56.43 354.29 56.43 C 349.69 68.06 348.05 67.3 337.24 66.89 Z" fill="url(#gGold)" opacity=".9"/><path d="M 370.72 58.62 C 367 50.1 374.01 43.98 374.01 43.98 C 377.73 52.51 376.49 53 370.72 58.62 Z" fill="url(#gGold)" opacity=".9"/><path d="M 404.2 57.22 C 410.04 48.43 420.17 51.39 420.17 51.39 C 414.33 60.17 413.1 59.29 404.2 57.22 Z" fill="url(#gGold)" opacity=".9"/><path d="M 433.96 61.22 C 431.94 54 438.31 50.04 438.31 50.04 C 440.33 57.26 439.27 57.49 433.96 61.22 Z" fill="url(#gGold)" opacity=".9"/><circle cx="436" cy="118" r="2.0" fill="url(#gGold)"/><circle cx="390" cy="126" r="1.6" fill="url(#gGold)"/><circle cx="350" cy="124" r="1.2" fill="url(#gGold)"/><path d="M 240 62 C 240 74 236 84 240 96 C 244 84 240 74 240 62 Z" fill="url(#gGold)"/><path d="M 240 32.7 C 229.5 45.3 227.4 53.7 240 55.8 C 252.6 53.7 250.5 45.3 240 32.7 Z" fill="url(#gGold)"/><path d="M 240 57.9 C 223.2 45.3 208.5 53.7 212.7 64.2 C 214.8 72.6 227.4 70.5 240 64.2 Z" fill="url(#gGold)"/><path d="M 240 57.9 C 256.8 45.3 271.5 53.7 267.3 64.2 C 265.2 72.6 252.6 70.5 240 64.2 Z" fill="url(#gGold)"/><circle cx="240" cy="70.5" r="3.36" fill="#b8873a"/><path d="M 204 96 C 222 104 258 104 276 96" fill="none" stroke="url(#gGold)" stroke-width="1.6"/></svg>
+    <h2 class="wtitle"><span data-t="황금안 아기님에서">황금안 아기님에서</span><span data-t="대륙 거상까지">대륙 거상까지</span></h2>
+    <p class="wep">PROLOGUE · 탄생과 비극</p>
+    <p class="wmeta">로맨스 판타지 · 프롤로그</p>
+    <svg class="orn orn-bottom" viewBox="0 0 420 92" aria-hidden="true"><defs><linearGradient id="gGoldB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e7c684"/><stop offset="0.5" stop-color="#b8873a"/><stop offset="1" stop-color="#e7c684"/></linearGradient></defs><path d="M 184 46 C 181.45 46.6 173.82 48.44 168.73 49.58 C 163.64 50.72 158.55 51.86 153.45 52.84 C 148.36 53.83 143.27 54.75 138.18 55.49 C 133.09 56.23 128 56.86 122.91 57.28 C 117.82 57.71 112.73 57.97 107.64 58.04 C 102.55 58.11 97.45 57.98 92.36 57.68 C 87.27 57.37 82.18 56.86 77.09 56.19 C 72 55.52 66.91 54.65 61.82 53.67 C 56.73 52.69 51.64 51.52 46.55 50.3 C 41.45 49.07 36.36 47.69 31.27 46.31 C 26.18 44.93 18.55 42.72 16 42" fill="none" stroke="url(#gGoldB)" stroke-width="2.2" stroke-linecap="round"/><path d="M 4 47.74 C 4.94 48.12 7.72 49.63 9.65 50.03 C 11.59 50.42 13.71 50.44 15.61 50.13 C 17.52 49.82 19.45 49.09 21.08 48.14 C 22.7 47.19 24.22 45.86 25.36 44.43 C 26.51 42.99 27.42 41.25 27.97 39.54 C 28.51 37.84 28.73 35.94 28.63 34.2 C 28.53 32.46 28.07 30.65 27.37 29.1 C 26.67 27.56 25.62 26.08 24.45 24.92 C 23.28 23.76 21.81 22.78 20.34 22.14 C 18.87 21.49 17.2 21.12 15.65 21.05 C 14.09 20.97 12.45 21.22 11.02 21.69 C 9.58 22.17 8.18 22.96 7.05 23.89 C 5.92 24.82 4.93 26.03 4.23 27.26 C 3.53 28.49 3.05 29.92 2.85 31.28 C 2.65 32.63 2.72 34.09 3 35.38 C 3.29 36.67 3.86 37.96 4.56 39.02 C 5.27 40.09 6.23 41.05 7.23 41.76 C 8.24 42.47 9.43 43 10.58 43.29 C 11.73 43.58 12.98 43.64 14.11 43.51 C 15.24 43.37 16.39 42.99 17.35 42.48 C 18.31 41.96 19.2 41.22 19.88 40.43 C 20.56 39.65 21.1 38.68 21.44 37.74 C 21.77 36.8 21.91 35.75 21.89 34.8 C 21.86 33.85 21.63 32.87 21.28 32.04 C 20.92 31.21 20.03 30.18 19.78 29.81" fill="none" stroke="url(#gGoldB)" stroke-width="2" stroke-linecap="round"/><path d="M 90 54 C 80.22 55.21 75.96 46.33 75.96 46.33 C 85.74 45.12 85.89 46.51 90 54 Z" fill="url(#gGoldB)"/><path d="M 132 50 C 128.21 57.1 120.29 55.65 120.29 55.65 C 124.08 48.55 125.08 49.12 132 50 Z" fill="url(#gGoldB)"/><path d="M 236 46 C 238.55 46.6 246.18 48.44 251.27 49.58 C 256.36 50.72 261.45 51.86 266.55 52.84 C 271.64 53.83 276.73 54.75 281.82 55.49 C 286.91 56.23 292 56.86 297.09 57.28 C 302.18 57.71 307.27 57.97 312.36 58.04 C 317.45 58.11 322.55 57.98 327.64 57.68 C 332.73 57.37 337.82 56.86 342.91 56.19 C 348 55.52 353.09 54.65 358.18 53.67 C 363.27 52.69 368.36 51.52 373.45 50.3 C 378.55 49.07 383.64 47.69 388.73 46.31 C 393.82 44.93 401.45 42.72 404 42" fill="none" stroke="url(#gGoldB)" stroke-width="2.2" stroke-linecap="round"/><path d="M 396 47.74 C 395.34 46.96 393.06 44.78 392.08 43.06 C 391.11 41.34 390.44 39.33 390.15 37.42 C 389.87 35.51 389.96 33.45 390.36 31.61 C 390.77 29.77 391.58 27.92 392.59 26.39 C 393.6 24.86 394.98 23.45 396.43 22.41 C 397.89 21.37 399.63 20.58 401.32 20.14 C 403 19.7 404.86 19.58 406.55 19.77 C 408.23 19.96 409.96 20.51 411.43 21.26 C 412.89 22.02 414.27 23.12 415.34 24.32 C 416.4 25.52 417.27 27 417.82 28.45 C 418.37 29.91 418.64 31.55 418.63 33.06 C 418.62 34.57 418.29 36.15 417.76 37.51 C 417.22 38.87 416.38 40.18 415.42 41.23 C 414.46 42.27 413.25 43.16 412.02 43.77 C 410.79 44.38 409.38 44.76 408.07 44.89 C 406.75 45.01 405.35 44.87 404.12 44.52 C 402.89 44.18 401.68 43.56 400.7 42.82 C 399.71 42.09 398.84 41.11 398.21 40.11 C 397.58 39.11 397.14 37.93 396.92 36.82 C 396.7 35.7 396.71 34.49 396.91 33.42 C 397.1 32.35 397.53 31.27 398.07 30.38 C 398.61 29.49 399.37 28.68 400.16 28.07 C 400.95 27.47 401.9 27.01 402.81 26.74 C 403.72 26.47 404.73 26.4 405.63 26.47 C 406.53 26.55 407.78 27.09 408.21 27.21" fill="none" stroke="url(#gGoldB)" stroke-width="2" stroke-linecap="round"/><path d="M 330 54 C 334.26 45.12 344.04 46.33 344.04 46.33 C 339.78 55.21 338.52 54.59 330 54 Z" fill="url(#gGoldB)"/><path d="M 288 50 C 295.92 48.55 299.71 55.65 299.71 55.65 C 291.79 57.1 291.61 55.97 288 50 Z" fill="url(#gGoldB)"/><path d="M 210 40 l 0 26" stroke="url(#gGoldB)" stroke-width="1.6"/><circle cx="210" cy="72" r="3.4" fill="url(#gGoldB)"/><circle cx="210" cy="34" r="2.4" fill="url(#gGoldB)"/></svg>
+  </div>
+  <div class="cuts">
+      <div class="row p-melt-b al-c first" id="cut-01" style="--gap:0px;--p:#ffffff;--b:#04060d">
+        <figure class="frame" style="--cw:100%;aspect-ratio:16/9;--pos:50% 42%">
+          <img src="img/01.jpg" alt="01" width="1024" height="1536" decoding="async">
+        </figure>
+        <svg class="ov sfx" viewBox="0 0 334 120" style="--x:70%;--y:24%;--w:38%;--rot:-8deg" aria-hidden="true"><text fill="none" stroke="#241d16" stroke-width="24" stroke-linejoin="round" x="167" y="98" text-anchor="middle" textLength="320" lengthAdjust="spacing">쏴아아아</text><text fill="#7ba7dc" stroke="#ffffff" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke" x="167" y="98" text-anchor="middle" textLength="320" lengthAdjust="spacing">쏴아아아</text></svg><div class="ov narr " style="--x:31%;--y:122%;--w:52%"><p>그 밤, 공작가의 창은</p><p>단 한 칸만 켜져 있었다.</p></div>
+      </div>
+      <div class="row p-frame al-l" id="cut-27" style="--gap:120px;--p:#04060d;--b:#0d0d13">
+        <figure class="frame" style="--cw:66%;aspect-ratio:1/1.42;--pos:50% 34%">
+          <img src="img/27.jpg" alt="27" width="1024" height="1536" decoding="async">
+        </figure>
+        <div class="ov narr " style="--x:70%;--y:84%;--w:50%"><p>어두운 복도를 지키는 건,</p><p>흔들리는 촛불뿐이었다.</p></div>
+      </div>
+      <div class="row p-frame al-r" id="cut-28" style="--gap:96px;--p:#0d0d13;--b:#161212">
+        <figure class="frame" style="--cw:50%;aspect-ratio:1/1.5;--pos:50% 28%">
+          <img src="img/28.jpg" alt="28" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov say" style="--x:30%;--y:30%;--w:42%;--rot:0deg"><svg class="say-art" viewBox="0 0 320 188" preserveAspectRatio="none" aria-hidden="true"><path d="M 296.00 94.00 L 295.48 100.10 L 293.93 106.16 L 291.37 112.12 L 287.80 117.94 L 283.26 123.58 L 277.78 129.00 L 271.40 134.15 L 264.18 139.00 L 256.17 143.50 L 251.00 146.02 Q 228.82 166.68 214.04 180.45 Q 205.58 173.04 192.90 161.92 L 183.62 162.94 L 171.85 163.73 L 160.00 164.00 L 148.15 163.73 L 136.38 162.94 L 124.80 161.61 L 113.49 159.78 L 102.52 157.44 L 92.00 154.62 L 81.99 151.34 L 72.58 147.62 L 63.83 143.50 L 55.82 139.00 L 48.60 134.15 L 42.22 129.00 L 36.74 123.58 L 32.20 117.94 L 28.63 112.12 L 26.07 106.16 L 24.52 100.10 L 24.00 94.00 L 24.52 87.90 L 26.07 81.84 L 28.63 75.88 L 32.20 70.06 L 36.74 64.42 L 42.22 59.00 L 48.60 53.85 L 55.82 49.00 L 63.83 44.50 L 72.58 40.38 L 81.99 36.66 L 92.00 33.38 L 102.52 30.56 L 113.49 28.22 L 124.80 26.39 L 136.38 25.06 L 148.15 24.27 L 160.00 24.00 L 171.85 24.27 L 183.62 25.06 L 195.20 26.39 L 206.51 28.22 L 217.48 30.56 L 228.00 33.38 L 238.01 36.66 L 247.42 40.38 L 256.17 44.50 L 264.18 49.00 L 271.40 53.85 L 277.78 59.00 L 283.26 64.42 L 287.80 70.06 L 291.37 75.88 L 293.93 81.84 L 295.48 87.90 Z" fill="#ffffff" stroke="#1b1712" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 6"/></svg><p>……부인,<br>제발 무사하세요.</p></div>
+      </div>
+      <div class="row p-melt al-c" id="cut-29" style="--gap:104px;--p:#161212;--b:#05060d">
+        <figure class="frame" style="--cw:100%;aspect-ratio:2/1;--pos:50% 40%">
+          <img src="img/29.jpg" alt="29" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:30%;--y:118%;--w:48%"><p>그날 밤, 빗속에서</p><p>비극이 먼저 시작되고 있었다.</p></div>
+      </div>
+      <div class="row p-frame al-l" id="cut-11" style="--gap:98px;--p:#05060d;--b:#574741">
+        <figure class="frame" style="--cw:52%;aspect-ratio:1/1.42;--pos:50% 26%">
+          <img src="img/11.jpg" alt="11" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <svg class="ov sfx" viewBox="0 0 254 120" style="--x:74%;--y:20%;--w:24%;--rot:-7deg" aria-hidden="true"><text fill="none" stroke="#241d16" stroke-width="24" stroke-linejoin="round" x="127" y="98" text-anchor="middle" textLength="240" lengthAdjust="spacing">스르륵</text><text fill="#b9c7d8" stroke="#ffffff" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke" x="127" y="98" text-anchor="middle" textLength="240" lengthAdjust="spacing">스르륵</text></svg><div class="ov narr " style="--x:68%;--y:82%;--w:50%"><p>첫 숨을 들이쉰 아이가,</p><p>가장 먼저 뜬 것은 눈이었다.</p></div>
+      </div>
+      <div class="row p-melt al-c" id="cut-02" style="--gap:92px;--p:#574741;--b:#423a45">
+        <figure class="frame" style="--cw:86%;aspect-ratio:1/1.2;--pos:50% 32%">
+          <img src="img/02.jpg" alt="02" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov say small" style="--x:72%;--y:12%;--w:38%;--rot:0deg"><svg class="say-art" viewBox="0 0 320 148" preserveAspectRatio="none" aria-hidden="true"><path d="M 296.00 74.00 L 295.48 78.36 L 293.93 82.68 L 291.37 86.94 L 287.80 91.10 L 283.26 95.13 L 277.78 99.00 L 271.40 102.68 L 264.18 106.14 L 256.17 109.36 L 247.42 112.30 L 238.01 114.96 L 228.00 117.30 L 217.48 119.32 L 206.51 120.98 L 195.20 122.30 L 183.62 123.24 L 171.85 123.81 L 160.00 124.00 L 148.15 123.81 L 136.38 123.24 L 127.10 122.51 Q 91.12 128.36 67.13 132.25 Q 67.88 123.81 69.00 111.16 L 63.83 109.36 L 55.82 106.14 L 48.60 102.68 L 42.22 99.00 L 36.74 95.13 L 32.20 91.10 L 28.63 86.94 L 26.07 82.68 L 24.52 78.36 L 24.00 74.00 L 24.52 69.64 L 26.07 65.32 L 28.63 61.06 L 32.20 56.90 L 36.74 52.87 L 42.22 49.00 L 48.60 45.32 L 55.82 41.86 L 63.83 38.64 L 72.58 35.70 L 81.99 33.04 L 92.00 30.70 L 102.52 28.68 L 113.49 27.02 L 124.80 25.70 L 136.38 24.76 L 148.15 24.19 L 160.00 24.00 L 171.85 24.19 L 183.62 24.76 L 195.20 25.70 L 206.51 27.02 L 217.48 28.68 L 228.00 30.70 L 238.01 33.04 L 247.42 35.70 L 256.17 38.64 L 264.18 41.86 L 271.40 45.32 L 277.78 49.00 L 283.26 52.87 L 287.80 56.90 L 291.37 61.06 L 293.93 65.32 L 295.48 69.64 Z" fill="#ffffff" stroke="#1b1712" stroke-width="2.8" stroke-linejoin="round"/></svg><p>황금안이구나.</p></div><div class="ov say small" style="--x:81%;--y:33%;--w:47%;--rot:0deg"><svg class="say-art" viewBox="0 0 320 188" preserveAspectRatio="none" aria-hidden="true"><path d="M 296.00 94.00 L 295.48 100.10 L 293.93 106.16 L 291.37 112.12 L 287.80 117.94 L 283.26 123.58 L 277.78 129.00 L 271.40 134.15 L 264.18 139.00 L 256.17 143.50 L 247.42 147.62 L 238.01 151.34 L 228.00 154.62 L 217.48 157.44 L 206.51 159.78 L 195.20 161.61 L 183.62 162.94 L 171.85 163.73 L 160.00 164.00 L 148.15 163.73 L 136.38 162.94 L 124.80 161.61 L 113.49 159.78 L 102.52 157.44 L 92.00 154.62 L 81.99 151.34 L 72.58 147.62 L 63.83 143.50 L 55.82 139.00 L 48.60 134.15 L 42.22 129.00 L 36.74 123.58 L 33.90 120.22 Q 15.68 112.17 3.54 106.80 Q 12.02 98.76 24.75 86.68 L 26.07 81.84 L 28.63 75.88 L 32.20 70.06 L 36.74 64.42 L 42.22 59.00 L 48.60 53.85 L 55.82 49.00 L 63.83 44.50 L 72.58 40.38 L 81.99 36.66 L 92.00 33.38 L 102.52 30.56 L 113.49 28.22 L 124.80 26.39 L 136.38 25.06 L 148.15 24.27 L 160.00 24.00 L 171.85 24.27 L 183.62 25.06 L 195.20 26.39 L 206.51 28.22 L 217.48 30.56 L 228.00 33.38 L 238.01 36.66 L 247.42 40.38 L 256.17 44.50 L 264.18 49.00 L 271.40 53.85 L 277.78 59.00 L 283.26 64.42 L 287.80 70.06 L 291.37 75.88 L 293.93 81.84 L 295.48 87.90 Z" fill="#ffffff" stroke="#1b1712" stroke-width="2.8" stroke-linejoin="round"/></svg><p>이 아이는,<br>진가를 알아보는 눈을 타고났어.</p></div>
+      </div>
+      <div class="row p-frame al-r" id="cut-12" style="--gap:100px;--p:#423a45;--b:#504651">
+        <figure class="frame" style="--cw:54%;aspect-ratio:1/1.55;--pos:50% 26%">
+          <img src="img/12.jpg" alt="12" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov say" style="--x:28%;--y:22%;--w:44%;--rot:0deg"><svg class="say-art" viewBox="0 0 320 188" preserveAspectRatio="none" aria-hidden="true"><path d="M 296.00 94.00 L 295.48 100.10 L 293.93 106.16 L 291.37 112.12 L 287.80 117.94 L 283.26 123.58 L 277.78 129.00 L 271.40 134.15 L 264.18 139.00 L 256.17 143.50 L 251.00 146.02 Q 228.82 166.68 214.04 180.45 Q 205.58 173.04 192.90 161.92 L 183.62 162.94 L 171.85 163.73 L 160.00 164.00 L 148.15 163.73 L 136.38 162.94 L 124.80 161.61 L 113.49 159.78 L 102.52 157.44 L 92.00 154.62 L 81.99 151.34 L 72.58 147.62 L 63.83 143.50 L 55.82 139.00 L 48.60 134.15 L 42.22 129.00 L 36.74 123.58 L 32.20 117.94 L 28.63 112.12 L 26.07 106.16 L 24.52 100.10 L 24.00 94.00 L 24.52 87.90 L 26.07 81.84 L 28.63 75.88 L 32.20 70.06 L 36.74 64.42 L 42.22 59.00 L 48.60 53.85 L 55.82 49.00 L 63.83 44.50 L 72.58 40.38 L 81.99 36.66 L 92.00 33.38 L 102.52 30.56 L 113.49 28.22 L 124.80 26.39 L 136.38 25.06 L 148.15 24.27 L 160.00 24.00 L 171.85 24.27 L 183.62 25.06 L 195.20 26.39 L 206.51 28.22 L 217.48 30.56 L 228.00 33.38 L 238.01 36.66 L 247.42 40.38 L 256.17 44.50 L 264.18 49.00 L 271.40 53.85 L 277.78 59.00 L 283.26 64.42 L 287.80 70.06 L 291.37 75.88 L 293.93 81.84 L 295.48 87.90 Z" fill="#ffffff" stroke="#1b1712" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 6"/></svg><p>리네. ……내가,<br>반드시 지켜 줄게.</p></div><svg class="ov sfx" viewBox="0 0 254 120" style="--x:72%;--y:80%;--w:24%;--rot:-6deg" aria-hidden="true"><text fill="none" stroke="#241d16" stroke-width="24" stroke-linejoin="round" x="127" y="98" text-anchor="middle" textLength="240" lengthAdjust="spacing">사르르</text><text fill="#c8a98a" stroke="#ffffff" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke" x="127" y="98" text-anchor="middle" textLength="240" lengthAdjust="spacing">사르르</text></svg>
+      </div>
+      <div class="row p-melt-b al-c" id="cut-30" style="--gap:108px;--p:#504651;--b:#342e2c">
+        <figure class="frame" style="--cw:92%;aspect-ratio:1/1.12;--pos:50% 40%">
+          <img src="img/30.jpg" alt="30" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:50%;--y:116%;--w:68%"><p>어머니가 아기를 안고 있던 시간은,</p><p>겨우 한 시간이었다.</p></div>
+      </div>
+      <div class="row p-frame al-l" id="cut-31" style="--gap:104px;--p:#342e2c;--b:#292423">
+        <figure class="frame" style="--cw:56%;aspect-ratio:1/1.6;--pos:50% 34%">
+          <img src="img/31.jpg" alt="31" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:66%;--y:86%;--w:50%"><p>문이 닫히고, 발소리는</p><p>복도 끝으로 사라졌다.</p></div>
+      </div>
+      <div class="row p-melt al-c" id="cut-32" style="--gap:110px;--p:#292423;--b:#111219">
+        <figure class="frame" style="--cw:88%;aspect-ratio:1/1.12;--pos:50% 44%">
+          <img src="img/32.jpg" alt="32" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:50%;--y:112%;--w:70%"><p>남은 것은, 아무것도 모르는 아기와</p><p>식어 가는 방뿐이었다.</p></div>
+      </div>
+      <div class="row p-diag-b al-c" id="cut-03" style="--gap:118px;--tilt:-0.8deg;--p:#111219;--b:#171b23"><div class="actmark" id="act2"><span>비극</span></div>
+        <figure class="frame" style="--cw:100%;aspect-ratio:1/1.02;--pos:50% 54%">
+          <img src="img/03.jpg" alt="03" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <svg class="ov sfx" viewBox="0 0 334 120" style="--x:68%;--y:17%;--w:40%;--rot:-7deg" aria-hidden="true"><text fill="none" stroke="#241d16" stroke-width="24" stroke-linejoin="round" x="167" y="98" text-anchor="middle" textLength="320" lengthAdjust="spacing">우지끈!</text><text fill="#cf7248" stroke="#ffffff" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke" x="167" y="98" text-anchor="middle" textLength="320" lengthAdjust="spacing">우지끈!</text></svg><div class="ov narr " style="--x:30%;--y:88%;--w:50%"><p>그리고 그날 밤,</p><p>폭풍우가 어머니를 앗아갔다.</p></div>
+      </div>
+      <div class="row p-frame al-r" id="cut-13" style="--gap:104px;--p:#171b23;--b:#251512">
+        <figure class="frame" style="--cw:56%;aspect-ratio:1/1.5;--pos:50% 44%">
+          <img src="img/13.jpg" alt="13" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov shout" style="--x:28%;--y:24%;--w:52%;--rot:-3deg"><svg class="shout-art" viewBox="0 0 320 200" preserveAspectRatio="none" aria-hidden="true"><path d="M 156.66 3.00 L 181.99 15.52 L 216.02 6.09 L 228.73 25.65 L 264.23 24.80 L 266.85 43.27 L 296.35 50.52 L 288.77 67.50 L 317.00 79.57 L 296.11 94.32 L 305.78 109.99 L 277.82 119.50 L 280.36 137.07 L 262.46 149.09 L 284.38 197.00 L 210.41 161.13 L 186.98 173.57 L 156.66 162.71 L 127.03 171.66 L 106.69 155.97 L 74.67 157.78 L 67.35 139.49 L 29.07 138.63 L 37.61 118.94 L 6.51 110.15 L 22.49 94.06 L 3.00 79.90 L 25.00 67.57 L 14.42 49.84 L 44.53 42.49 L 49.02 24.75 L 83.71 24.89 L 99.02 8.44 L 131.16 15.01 Z" fill="#fff" stroke="#1b1712" stroke-width="2.6" stroke-linejoin="round"/></svg><p>……말을 멈춰!<br>이 길은, 원래—</p></div><svg class="ov sfx" viewBox="0 0 334 120" style="--x:34%;--y:88%;--w:38%;--rot:-5deg" aria-hidden="true"><text fill="none" stroke="#241d16" stroke-width="24" stroke-linejoin="round" x="167" y="98" text-anchor="middle" textLength="320" lengthAdjust="spacing">덜컹덜컹</text><text fill="#b9b0a2" stroke="#ffffff" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke" x="167" y="98" text-anchor="middle" textLength="320" lengthAdjust="spacing">덜컹덜컹</text></svg>
+      </div>
+      <div class="row p-melt-t al-c" id="cut-14" style="--gap:96px;--p:#251512;--b:#15181f">
+        <figure class="frame" style="--cw:88%;aspect-ratio:1/1.15;--pos:50% 38%">
+          <img src="img/14.jpg" alt="14" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:30%;--y:6%;--w:46%"><p>부고는, 빗속에서 먼저 도착했다.</p></div><div class="ov say" style="--x:70%;--y:82%;--w:48%;--rot:0deg"><svg class="say-art" viewBox="0 0 320 188" preserveAspectRatio="none" aria-hidden="true"><path d="M 296.00 94.00 L 295.48 100.10 L 293.93 106.16 L 291.37 112.12 L 287.80 117.94 L 283.26 123.58 L 277.78 129.00 L 271.40 134.15 L 264.18 139.00 L 256.17 143.50 L 247.42 147.62 L 238.01 151.34 L 228.00 154.62 L 217.48 157.44 L 206.51 159.78 L 195.20 161.61 L 183.62 162.94 L 171.85 163.73 L 160.00 164.00 L 148.15 163.73 L 136.38 162.94 L 124.80 161.61 L 113.49 159.78 L 102.52 157.44 L 92.00 154.62 L 81.99 151.34 L 72.58 147.62 L 63.83 143.50 L 55.82 139.00 L 48.60 134.15 L 42.22 129.00 L 36.74 123.58 L 32.20 117.94 L 28.63 112.12 L 26.07 106.16 L 24.52 100.10 L 24.00 94.00 L 24.52 87.90 L 26.07 81.84 L 28.63 75.88 L 32.20 70.06 L 36.74 64.42 L 42.22 59.00 L 48.60 53.85 L 55.82 49.00 L 63.83 44.50 L 69.00 41.98 Q 91.18 21.32 105.96 7.55 Q 114.42 14.96 127.10 26.08 L 136.38 25.06 L 148.15 24.27 L 160.00 24.00 L 171.85 24.27 L 183.62 25.06 L 195.20 26.39 L 206.51 28.22 L 217.48 30.56 L 228.00 33.38 L 238.01 36.66 L 247.42 40.38 L 256.17 44.50 L 264.18 49.00 L 271.40 53.85 L 277.78 59.00 L 283.26 64.42 L 287.80 70.06 L 291.37 75.88 L 293.93 81.84 L 295.48 87.90 Z" fill="#ffffff" stroke="#1b1712" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 6"/></svg><p>……거짓말이야. 아가씨가,<br>태어난 지 한 해도 안 됐는데.</p></div>
+      </div>
+      <div class="row p-melt-t al-c" id="cut-33" style="--gap:120px;--p:#15181f;--b:#5f564d"><div class="actmark" id="act3"><span>남겨진 아기</span></div>
+        <figure class="frame" style="--cw:92%;aspect-ratio:1/1.14;--pos:50% 42%">
+          <img src="img/33.jpg" alt="33" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:32%;--y:116%;--w:52%"><p>장례가 끝난 뒤,</p><p>아기방에는 볕만 남았다.</p></div>
+      </div>
+      <div class="row p-frame al-l" id="cut-34" style="--gap:96px;--p:#5f564d;--b:#050406">
+        <figure class="frame" style="--cw:56%;aspect-ratio:1/1.5;--pos:50% 34%">
+          <img src="img/34.jpg" alt="34" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov say small" style="--x:68%;--y:34%;--w:42%;--rot:0deg"><svg class="say-art" viewBox="0 0 320 188" preserveAspectRatio="none" aria-hidden="true"><path d="M 296.00 94.00 L 295.48 100.10 L 293.93 106.16 L 291.37 112.12 L 287.80 117.94 L 283.26 123.58 L 277.78 129.00 L 271.40 134.15 L 264.18 139.00 L 256.17 143.50 L 247.42 147.62 L 238.01 151.34 L 228.00 154.62 L 217.48 157.44 L 206.51 159.78 L 195.20 161.61 L 183.62 162.94 L 171.85 163.73 L 160.00 164.00 L 148.15 163.73 L 136.38 162.94 L 127.10 161.92 Q 91.12 165.83 67.13 168.43 Q 67.88 159.47 69.00 146.02 L 63.83 143.50 L 55.82 139.00 L 48.60 134.15 L 42.22 129.00 L 36.74 123.58 L 32.20 117.94 L 28.63 112.12 L 26.07 106.16 L 24.52 100.10 L 24.00 94.00 L 24.52 87.90 L 26.07 81.84 L 28.63 75.88 L 32.20 70.06 L 36.74 64.42 L 42.22 59.00 L 48.60 53.85 L 55.82 49.00 L 63.83 44.50 L 72.58 40.38 L 81.99 36.66 L 92.00 33.38 L 102.52 30.56 L 113.49 28.22 L 124.80 26.39 L 136.38 25.06 L 148.15 24.27 L 160.00 24.00 L 171.85 24.27 L 183.62 25.06 L 195.20 26.39 L 206.51 28.22 L 217.48 30.56 L 228.00 33.38 L 238.01 36.66 L 247.42 40.38 L 256.17 44.50 L 264.18 49.00 L 271.40 53.85 L 277.78 59.00 L 283.26 64.42 L 287.80 70.06 L 291.37 75.88 L 293.93 81.84 L 295.48 87.90 Z" fill="#ffffff" stroke="#1b1712" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 6"/></svg><p>저 아기,<br>요즘 누가 봐?</p></div>
+      </div>
+      <div class="row p-frame al-c" id="cut-35" style="--gap:100px;--p:#050406;--b:#b7ab9f">
+        <figure class="frame" style="--cw:84%;aspect-ratio:1/1.2;--pos:50% 36%">
+          <img src="img/35.jpg" alt="35" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:50%;--y:112%;--w:72%"><p>젖병도, 인형도.</p><p>시시한 장난감에는 고개를 돌렸다.</p></div>
+      </div>
+      <div class="row p-melt al-c" id="cut-36" style="--gap:104px;--p:#b7ab9f;--b:#4b4845">
+        <figure class="frame" style="--cw:100%;aspect-ratio:2/1;--pos:50% 50%">
+          <img src="img/36.jpg" alt="36" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:30%;--y:118%;--w:48%"><p>버려진 인형처럼,</p><p>아기방에는 적막만 남았다.</p></div>
+      </div>
+      <div class="row p-frame al-l" id="cut-37" style="--gap:100px;--p:#4b4845;--b:#1b1e31">
+        <figure class="frame" style="--cw:52%;aspect-ratio:1/1.48;--pos:50% 30%">
+          <img src="img/37.jpg" alt="37" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:70%;--y:82%;--w:46%"><p>그런데 아기는, 자꾸만</p><p>한 곳만 보았다.</p></div>
+      </div>
+      <div class="row p-frame al-r" id="cut-38" style="--gap:96px;--p:#1b1e31;--b:#121215">
+        <figure class="frame" style="--cw:70%;aspect-ratio:1/1.34;--pos:50% 40%">
+          <img src="img/38.jpg" alt="38" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:28%;--y:82%;--w:44%"><p>서재의 문은, 늘</p><p>한 뼘쯤 열려 있었다.</p></div>
+      </div>
+      <div class="row p-melt-b al-c" id="cut-39" style="--gap:116px;--p:#121215;--b:#201812"><div class="actmark" id="act4"><span>서재의 금화</span></div>
+        <figure class="frame" style="--cw:92%;aspect-ratio:1/1.14;--pos:50% 44%">
+          <img src="img/39.jpg" alt="39" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:30%;--y:116%;--w:50%"><p>겨우 열 달 된 아이가,</p><p>혼자 그 불빛을 따라갔다.</p></div>
+      </div>
+      <div class="row p-frame al-l" id="cut-40" style="--gap:98px;--p:#201812;--b:#1f170f">
+        <figure class="frame" style="--cw:60%;aspect-ratio:1/1.46;--pos:50% 40%">
+          <img src="img/40.jpg" alt="40" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:70%;--y:84%;--w:48%"><p>책상 아래는, 아이가</p><p>처음 본 세상이었다.</p></div>
+      </div>
+      <div class="row p-frame al-r" id="cut-41" style="--gap:104px;--p:#1f170f;--b:#161110">
+        <figure class="frame" style="--cw:74%;aspect-ratio:1/1.3;--pos:50% 28%">
+          <img src="img/41.jpg" alt="41" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov say" style="--x:28%;--y:26%;--w:46%;--rot:0deg"><svg class="say-art" viewBox="0 0 320 188" preserveAspectRatio="none" aria-hidden="true"><path d="M 296.00 94.00 L 295.48 100.10 L 293.93 106.16 L 291.37 112.12 L 287.80 117.94 L 283.26 123.58 L 277.78 129.00 L 271.40 134.15 L 264.18 139.00 L 256.17 143.50 L 251.00 146.02 Q 228.82 166.68 214.04 180.45 Q 205.58 173.04 192.90 161.92 L 183.62 162.94 L 171.85 163.73 L 160.00 164.00 L 148.15 163.73 L 136.38 162.94 L 124.80 161.61 L 113.49 159.78 L 102.52 157.44 L 92.00 154.62 L 81.99 151.34 L 72.58 147.62 L 63.83 143.50 L 55.82 139.00 L 48.60 134.15 L 42.22 129.00 L 36.74 123.58 L 32.20 117.94 L 28.63 112.12 L 26.07 106.16 L 24.52 100.10 L 24.00 94.00 L 24.52 87.90 L 26.07 81.84 L 28.63 75.88 L 32.20 70.06 L 36.74 64.42 L 42.22 59.00 L 48.60 53.85 L 55.82 49.00 L 63.83 44.50 L 72.58 40.38 L 81.99 36.66 L 92.00 33.38 L 102.52 30.56 L 113.49 28.22 L 124.80 26.39 L 136.38 25.06 L 148.15 24.27 L 160.00 24.00 L 171.85 24.27 L 183.62 25.06 L 195.20 26.39 L 206.51 28.22 L 217.48 30.56 L 228.00 33.38 L 238.01 36.66 L 247.42 40.38 L 256.17 44.50 L 264.18 49.00 L 271.40 53.85 L 277.78 59.00 L 283.26 64.42 L 287.80 70.06 L 291.37 75.88 L 293.93 81.84 L 295.48 87.90 Z" fill="#ffffff" stroke="#1b1712" stroke-width="2.8" stroke-linejoin="round"/></svg><p>……네가,<br>어떻게 여기까지.</p></div>
+      </div>
+      <div class="row p-frame al-c" id="cut-04" style="--gap:104px;--p:#161110;--b:#0b0c10">
+        <figure class="frame" style="--cw:84%;aspect-ratio:1/1.24;--pos:50% 30%">
+          <img src="img/04.jpg" alt="04" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov say small" style="--x:24%;--y:12%;--w:32%;--rot:0deg"><svg class="say-art" viewBox="0 0 320 148" preserveAspectRatio="none" aria-hidden="true"><path d="M 296.00 74.00 L 295.48 78.36 L 293.93 82.68 L 291.37 86.94 L 287.80 91.10 L 283.26 95.13 L 277.78 99.00 L 271.40 102.68 L 264.18 106.14 L 256.17 109.36 L 251.00 111.16 Q 228.82 129.46 214.04 141.66 Q 205.58 134.00 192.90 122.51 L 183.62 123.24 L 171.85 123.81 L 160.00 124.00 L 148.15 123.81 L 136.38 123.24 L 124.80 122.30 L 113.49 120.98 L 102.52 119.32 L 92.00 117.30 L 81.99 114.96 L 72.58 112.30 L 63.83 109.36 L 55.82 106.14 L 48.60 102.68 L 42.22 99.00 L 36.74 95.13 L 32.20 91.10 L 28.63 86.94 L 26.07 82.68 L 24.52 78.36 L 24.00 74.00 L 24.52 69.64 L 26.07 65.32 L 28.63 61.06 L 32.20 56.90 L 36.74 52.87 L 42.22 49.00 L 48.60 45.32 L 55.82 41.86 L 63.83 38.64 L 72.58 35.70 L 81.99 33.04 L 92.00 30.70 L 102.52 28.68 L 113.49 27.02 L 124.80 25.70 L 136.38 24.76 L 148.15 24.19 L 160.00 24.00 L 171.85 24.19 L 183.62 24.76 L 195.20 25.70 L 206.51 27.02 L 217.48 28.68 L 228.00 30.70 L 238.01 33.04 L 247.42 35.70 L 256.17 38.64 L 264.18 41.86 L 271.40 45.32 L 277.78 49.00 L 283.26 52.87 L 287.80 56.90 L 291.37 61.06 L 293.93 65.32 L 295.48 69.64 Z" fill="#ffffff" stroke="#1b1712" stroke-width="2.8" stroke-linejoin="round"/></svg><p>울지 마라.</p></div><div class="ov say" style="--x:74%;--y:68%;--w:48%;--rot:0deg"><svg class="say-art" viewBox="0 0 320 188" preserveAspectRatio="none" aria-hidden="true"><path d="M 296.00 94.00 L 295.48 100.10 L 293.93 106.16 L 291.37 112.12 L 287.80 117.94 L 283.26 123.58 L 277.78 129.00 L 271.40 134.15 L 264.18 139.00 L 256.17 143.50 L 247.42 147.62 L 238.01 151.34 L 228.00 154.62 L 217.48 157.44 L 206.51 159.78 L 195.20 161.61 L 183.62 162.94 L 171.85 163.73 L 160.00 164.00 L 148.15 163.73 L 136.38 162.94 L 124.80 161.61 L 113.49 159.78 L 102.52 157.44 L 92.00 154.62 L 81.99 151.34 L 72.58 147.62 L 63.83 143.50 L 55.82 139.00 L 48.60 134.15 L 42.22 129.00 L 36.74 123.58 L 33.90 120.22 Q 15.68 112.17 3.54 106.80 Q 12.02 98.76 24.75 86.68 L 26.07 81.84 L 28.63 75.88 L 32.20 70.06 L 36.74 64.42 L 42.22 59.00 L 48.60 53.85 L 55.82 49.00 L 63.83 44.50 L 72.58 40.38 L 81.99 36.66 L 92.00 33.38 L 102.52 30.56 L 113.49 28.22 L 124.80 26.39 L 136.38 25.06 L 148.15 24.27 L 160.00 24.00 L 171.85 24.27 L 183.62 25.06 L 195.20 26.39 L 206.51 28.22 L 217.48 30.56 L 228.00 33.38 L 238.01 36.66 L 247.42 40.38 L 256.17 44.50 L 264.18 49.00 L 271.40 53.85 L 277.78 59.00 L 283.26 64.42 L 287.80 70.06 L 291.37 75.88 L 293.93 81.84 L 295.48 87.90 Z" fill="#ffffff" stroke="#1b1712" stroke-width="2.8" stroke-linejoin="round"/></svg><p>이 집안에서 살아남으려면,<br>스스로 쓸모를 증명해라.</p></div>
+      </div>
+      <div class="row p-frame al-l" id="cut-15" style="--gap:100px;--p:#0b0c10;--b:#181416">
+        <figure class="frame" style="--cw:56%;aspect-ratio:1/1.4;--pos:50% 48%">
+          <img src="img/15.jpg" alt="15" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <svg class="ov sfx" viewBox="0 0 334 120" style="--x:74%;--y:30%;--w:30%;--rot:-6deg" aria-hidden="true"><text fill="none" stroke="#241d16" stroke-width="24" stroke-linejoin="round" x="167" y="98" text-anchor="middle" textLength="320" lengthAdjust="spacing">사각사각</text><text fill="#9aa7bb" stroke="#ffffff" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke" x="167" y="98" text-anchor="middle" textLength="320" lengthAdjust="spacing">사각사각</text></svg><div class="ov narr " style="--x:66%;--y:88%;--w:50%"><p>남은 것은 장례식이 아니라,</p><p>청구서였다.</p></div>
+      </div>
+      <div class="row p-frame al-r" id="cut-16" style="--gap:104px;--p:#181416;--b:#0c0c11">
+        <figure class="frame" style="--cw:70%;aspect-ratio:1/1.32;--pos:50% 28%">
+          <img src="img/16.jpg" alt="16" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov say" style="--x:30%;--y:24%;--w:48%;--rot:0deg"><svg class="say-art" viewBox="0 0 320 188" preserveAspectRatio="none" aria-hidden="true"><path d="M 296.00 94.00 L 295.48 100.10 L 293.93 106.16 L 291.37 112.12 L 287.80 117.94 L 283.26 123.58 L 277.78 129.00 L 271.40 134.15 L 264.18 139.00 L 256.17 143.50 L 251.00 146.02 Q 228.82 166.68 214.04 180.45 Q 205.58 173.04 192.90 161.92 L 183.62 162.94 L 171.85 163.73 L 160.00 164.00 L 148.15 163.73 L 136.38 162.94 L 124.80 161.61 L 113.49 159.78 L 102.52 157.44 L 92.00 154.62 L 81.99 151.34 L 72.58 147.62 L 63.83 143.50 L 55.82 139.00 L 48.60 134.15 L 42.22 129.00 L 36.74 123.58 L 32.20 117.94 L 28.63 112.12 L 26.07 106.16 L 24.52 100.10 L 24.00 94.00 L 24.52 87.90 L 26.07 81.84 L 28.63 75.88 L 32.20 70.06 L 36.74 64.42 L 42.22 59.00 L 48.60 53.85 L 55.82 49.00 L 63.83 44.50 L 72.58 40.38 L 81.99 36.66 L 92.00 33.38 L 102.52 30.56 L 113.49 28.22 L 124.80 26.39 L 136.38 25.06 L 148.15 24.27 L 160.00 24.00 L 171.85 24.27 L 183.62 25.06 L 195.20 26.39 L 206.51 28.22 L 217.48 30.56 L 228.00 33.38 L 238.01 36.66 L 247.42 40.38 L 256.17 44.50 L 264.18 49.00 L 271.40 53.85 L 277.78 59.00 L 283.26 64.42 L 287.80 70.06 L 291.37 75.88 L 293.93 81.84 L 295.48 87.90 Z" fill="#ffffff" stroke="#1b1712" stroke-width="2.8" stroke-linejoin="round"/></svg><p>네 어머니가 남긴 것은,<br>이 장부뿐이야.</p></div>
+      </div>
+      <div class="row p-frame al-c" id="cut-42" style="--gap:96px;--p:#0c0c11;--b:#35291d">
+        <figure class="frame" style="--cw:88%;aspect-ratio:1/1.1;--pos:50% 50%">
+          <img src="img/42.jpg" alt="42" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:30%;--y:110%;--w:48%"><p>그때, 책상 끝에서</p><p>금화 한 닢이 미끄러졌다.</p></div>
+      </div>
+      <div class="row p-melt al-c" id="cut-43" style="--gap:98px;--p:#35291d;--b:#150d09">
+        <figure class="frame" style="--cw:100%;aspect-ratio:2/1;--pos:50% 50%">
+          <img src="img/43.jpg" alt="43" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <svg class="ov sfx" viewBox="0 0 334 120" style="--x:60%;--y:20%;--w:42%;--rot:-4deg" aria-hidden="true"><text fill="none" stroke="#241d16" stroke-width="24" stroke-linejoin="round" x="167" y="98" text-anchor="middle" textLength="320" lengthAdjust="spacing">데구루루</text><text fill="#c9a24d" stroke="#ffffff" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke" x="167" y="98" text-anchor="middle" textLength="320" lengthAdjust="spacing">데구루루</text></svg>
+      </div>
+      <div class="row p-melt-b al-c" id="cut-17" style="--gap:96px;--p:#150d09;--b:#29201c">
+        <figure class="frame" style="--cw:92%;aspect-ratio:1/1.1;--pos:50% 56%">
+          <img src="img/17.jpg" alt="17" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <svg class="ov sfx" viewBox="0 0 174 120" style="--x:78%;--y:30%;--w:18%;--rot:8deg" aria-hidden="true"><text fill="none" stroke="#241d16" stroke-width="24" stroke-linejoin="round" x="87" y="98" text-anchor="middle" textLength="160" lengthAdjust="spacing">짤랑</text><text fill="#e0c07a" stroke="#ffffff" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke" x="87" y="98" text-anchor="middle" textLength="160" lengthAdjust="spacing">짤랑</text></svg><div class="ov narr " style="--x:32%;--y:116%;--w:46%"><p>금화는, 아기 앞에서 멈췄다.</p></div>
+      </div>
+      <div class="row p-frame al-l" id="cut-05" style="--gap:112px;--p:#29201c;--b:#181109">
+        <figure class="frame" style="--cw:54%;aspect-ratio:1/1.66;--pos:50% 50%">
+          <img src="img/05.jpg" alt="05" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <svg class="ov sfx" viewBox="0 0 94 120" style="--x:70%;--y:16%;--w:18%;--rot:-8deg" aria-hidden="true"><text fill="none" stroke="#241d16" stroke-width="24" stroke-linejoin="round" x="47" y="98" text-anchor="middle" textLength="80" lengthAdjust="spacing">꽉</text><text fill="#d8c19b" stroke="#ffffff" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke" x="47" y="98" text-anchor="middle" textLength="80" lengthAdjust="spacing">꽉</text></svg><div class="ov narr " style="--x:68%;--y:72%;--w:54%"><p>젖병을 밀어내고 금화를 쥔 아기는,</p><p>울지 않았다.</p></div>
+      </div>
+      <div class="row p-frame al-r" id="cut-44" style="--gap:100px;--p:#181109;--b:#171512">
+        <figure class="frame" style="--cw:54%;aspect-ratio:1/1.5;--pos:50% 28%">
+          <img src="img/44.jpg" alt="44" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov shout" style="--x:30%;--y:32%;--w:50%;--rot:2deg"><svg class="shout-art" viewBox="0 0 320 200" preserveAspectRatio="none" aria-hidden="true"><path d="M 161.52 3.00 L 186.40 18.97 L 220.43 7.44 L 232.39 30.28 L 270.51 27.19 L 271.23 49.48 L 301.50 57.47 L 295.07 76.72 L 317.00 91.05 L 299.07 107.54 L 312.06 125.81 L 282.19 136.29 L 304.99 165.60 L 304.97 195.37 L 254.16 190.67 L 210.68 176.87 L 191.44 197.00 L 161.52 186.73 L 131.71 196.66 L 111.76 177.83 L 73.74 185.91 L 71.00 160.11 L 29.52 160.35 L 39.13 136.82 L 10.18 125.95 L 27.04 107.37 L 3.00 90.88 L 25.09 76.22 L 20.30 57.09 L 50.15 48.72 L 51.75 26.67 L 89.12 28.78 L 103.04 8.10 L 136.80 19.48 Z" fill="#fff" stroke="#1b1712" stroke-width="2.6" stroke-linejoin="round"/></svg><p>아, 아가씨!<br>그건, 그건……!</p></div>
+      </div>
+      <div class="row p-frame al-l" id="cut-18" style="--gap:100px;--p:#171512;--b:#483622">
+        <figure class="frame" style="--cw:74%;aspect-ratio:1/1.3;--pos:50% 26%">
+          <img src="img/18.jpg" alt="18" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <svg class="ov sfx" viewBox="0 0 254 120" style="--x:76%;--y:12%;--w:32%;--rot:-7deg" aria-hidden="true"><text fill="none" stroke="#241d16" stroke-width="24" stroke-linejoin="round" x="127" y="98" text-anchor="middle" textLength="240" lengthAdjust="spacing">까르르</text><text fill="#d8a3a0" stroke="#ffffff" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke" x="127" y="98" text-anchor="middle" textLength="240" lengthAdjust="spacing">까르르</text></svg><div class="ov say small" style="--x:76%;--y:66%;--w:26%;--rot:0deg"><svg class="say-art" viewBox="0 0 320 148" preserveAspectRatio="none" aria-hidden="true"><path d="M 296.00 74.00 L 295.48 78.36 L 293.93 82.68 L 291.37 86.94 L 287.80 91.10 L 283.26 95.13 L 277.78 99.00 L 271.40 102.68 L 264.18 106.14 L 256.17 109.36 L 247.42 112.30 L 238.01 114.96 L 228.00 117.30 L 217.48 119.32 L 206.51 120.98 L 195.20 122.30 L 183.62 123.24 L 171.85 123.81 L 160.00 124.00 L 148.15 123.81 L 136.38 123.24 L 127.10 122.51 Q 91.12 128.36 67.13 132.25 Q 67.88 123.81 69.00 111.16 L 63.83 109.36 L 55.82 106.14 L 48.60 102.68 L 42.22 99.00 L 36.74 95.13 L 32.20 91.10 L 28.63 86.94 L 26.07 82.68 L 24.52 78.36 L 24.00 74.00 L 24.52 69.64 L 26.07 65.32 L 28.63 61.06 L 32.20 56.90 L 36.74 52.87 L 42.22 49.00 L 48.60 45.32 L 55.82 41.86 L 63.83 38.64 L 72.58 35.70 L 81.99 33.04 L 92.00 30.70 L 102.52 28.68 L 113.49 27.02 L 124.80 25.70 L 136.38 24.76 L 148.15 24.19 L 160.00 24.00 L 171.85 24.19 L 183.62 24.76 L 195.20 25.70 L 206.51 27.02 L 217.48 28.68 L 228.00 30.70 L 238.01 33.04 L 247.42 35.70 L 256.17 38.64 L 264.18 41.86 L 271.40 45.32 L 277.78 49.00 L 283.26 52.87 L 287.80 56.90 L 291.37 61.06 L 293.93 65.32 L 295.48 69.64 Z" fill="#ffffff" stroke="#1b1712" stroke-width="2.8" stroke-linejoin="round"/></svg><p>……아!</p></div><div class="ov narr " style="--x:72%;--y:98%;--w:48%"><p>금화의 무게를 알아본 아이는,</p><p>작은 손에 동전을 쥐고 웃었다.</p></div>
+      </div>
+      <div class="row p-melt al-c" id="cut-45" style="--gap:118px;--p:#483622;--b:#6b5b4e"><div class="actmark" id="act5"><span>황금안</span></div>
+        <figure class="frame" style="--cw:100%;aspect-ratio:2/1;--pos:50% 42%">
+          <img src="img/45.jpg" alt="45" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:30%;--y:118%;--w:50%"><p>금화를 처음 쥔 아이의 눈이,</p><p>별빛처럼 반짝였다.</p></div>
+      </div>
+      <div class="row p-frame al-l" id="cut-46" style="--gap:100px;--p:#6b5b4e;--b:#3c2f23">
+        <figure class="frame" style="--cw:56%;aspect-ratio:1/1.5;--pos:50% 44%">
+          <img src="img/46.jpg" alt="46" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:68%;--y:80%;--w:52%"><p>금화 한 닢이, 아이의 손안에서</p><p>금빛으로 피어올랐다.</p></div>
+      </div>
+      <div class="row p-melt al-c" id="cut-47" style="--gap:104px;--p:#3c2f23;--b:#716866">
+        <figure class="frame" style="--cw:100%;aspect-ratio:2.2/1;--pos:50% 40%">
+          <img src="img/47.jpg" alt="47" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov say" style="--x:72%;--y:108%;--w:44%;--rot:0deg"><svg class="say-art" viewBox="0 0 320 148" preserveAspectRatio="none" aria-hidden="true"><path d="M 296.00 74.00 L 295.48 78.36 L 293.93 82.68 L 291.37 86.94 L 287.80 91.10 L 283.26 95.13 L 277.78 99.00 L 271.40 102.68 L 264.18 106.14 L 256.17 109.36 L 247.42 112.30 L 238.01 114.96 L 228.00 117.30 L 217.48 119.32 L 206.51 120.98 L 195.20 122.30 L 183.62 123.24 L 171.85 123.81 L 160.00 124.00 L 148.15 123.81 L 136.38 123.24 L 124.80 122.30 L 113.49 120.98 L 102.52 119.32 L 92.00 117.30 L 81.99 114.96 L 72.58 112.30 L 63.83 109.36 L 55.82 106.14 L 48.60 102.68 L 42.22 99.00 L 36.74 95.13 L 32.20 91.10 L 28.63 86.94 L 26.07 82.68 L 24.52 78.36 L 24.00 74.00 L 24.52 69.64 L 26.07 65.32 L 28.63 61.06 L 32.20 56.90 L 36.74 52.87 L 42.22 49.00 L 48.60 45.32 L 55.82 41.86 L 63.83 38.64 L 69.00 36.84 Q 91.18 18.54 105.96 6.34 Q 114.42 14.00 127.10 25.49 L 136.38 24.76 L 148.15 24.19 L 160.00 24.00 L 171.85 24.19 L 183.62 24.76 L 195.20 25.70 L 206.51 27.02 L 217.48 28.68 L 228.00 30.70 L 238.01 33.04 L 247.42 35.70 L 256.17 38.64 L 264.18 41.86 L 271.40 45.32 L 277.78 49.00 L 283.26 52.87 L 287.80 56.90 L 291.37 61.06 L 293.93 65.32 L 295.48 69.64 Z" fill="#ffffff" stroke="#1b1712" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 6"/></svg><p>……황금안……?</p></div>
+      </div>
+      <div class="row p-frame al-r glow" id="cut-06" style="--gap:112px;--p:#716866;--b:#342d2d">
+        <figure class="frame" style="--cw:56%;aspect-ratio:1/1.62;--pos:50% 36%">
+          <img src="img/06.jpg" alt="06" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <svg class="ov sfx" viewBox="0 0 334 120" style="--x:32%;--y:7%;--w:36%;--rot:-8deg" aria-hidden="true"><text fill="none" stroke="#241d16" stroke-width="24" stroke-linejoin="round" x="167" y="98" text-anchor="middle" textLength="320" lengthAdjust="spacing">번쩍—!</text><text fill="#e2b24b" stroke="#ffffff" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke" x="167" y="98" text-anchor="middle" textLength="320" lengthAdjust="spacing">번쩍—!</text></svg><div class="ov narr " style="--x:70%;--y:40%;--w:30%"><p>그 순간,</p></div><div class="ov burst" style="--x:44%;--y:86%;--w:50%;--rot:-2deg"><svg class="burst-art" viewBox="0 0 300 210" preserveAspectRatio="none" aria-hidden="true"><path d="M 150 2.76 C 160.78 2.02 169.74 24.13 183.28 26.59 C 196.82 29.05 221.64 13.55 231.26 17.53 C 240.89 21.5 231.9 43.02 241.02 50.44 C 250.15 57.86 281.33 54.92 285.99 62.04 C 290.65 69.16 268.7 83.72 268.99 93.17 C 269.27 102.61 290.11 111.22 287.71 118.7 C 285.3 126.17 258.3 128.8 254.56 138.03 C 250.81 147.26 272.11 168.22 265.23 174.07 C 258.35 179.92 225.36 167.84 213.29 173.12 C 201.21 178.41 203.33 204.36 192.78 205.79 C 182.23 207.22 163.96 182.4 150 181.7 C 136.04 181.01 119.12 203.49 108.99 201.61 C 98.86 199.73 100.86 175.45 89.22 170.42 C 77.59 165.39 46.66 176.77 39.18 171.43 C 31.69 166.09 48.75 147.18 44.31 138.39 C 39.86 129.6 13.4 126.08 12.52 118.67 C 11.65 111.27 37.8 103.08 39.07 93.97 C 40.33 84.85 16.77 71.2 20.12 63.97 C 23.48 56.74 51.06 58.27 59.2 50.57 C 67.34 42.87 59.07 21.03 68.97 17.78 C 78.87 14.52 105.11 33.55 118.61 31.05 C 132.12 28.55 139.22 3.5 150 2.76 Z" fill="#fff" stroke="#1b1712" stroke-width="3.4" stroke-linejoin="round"/></svg><p>…아,<br>황금빛이다.</p></div>
+      </div>
+      <div class="row p-melt al-c" id="cut-48" style="--gap:124px;--p:#342d2d;--b:#1d2a3e">
+        <figure class="frame" style="--cw:100%;aspect-ratio:16/9;--pos:50% 42%">
+          <img src="img/48.jpg" alt="48" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:30%;--y:120%;--w:52%"><p>그 밤, 공작성의 창은 다시</p><p>한 칸만 켜져 있었다.</p></div>
+      </div>
+      <div class="row p-frame al-l" id="cut-49" style="--gap:108px;--p:#1d2a3e;--b:#181312">
+        <figure class="frame" style="--cw:54%;aspect-ratio:1/1.52;--pos:50% 30%">
+          <img src="img/49.jpg" alt="49" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        <div class="ov narr " style="--x:70%;--y:78%;--w:48%"><p>금화 한 닢과 함께,</p><p>이 아이의 새로운 운명이 시작되었다.</p></div>
+      </div>
+      <div class="row p-melt al-c" id="cut-50" style="--gap:120px;--p:#181312;--b:#09090a">
+        <figure class="frame" style="--cw:100%;aspect-ratio:2/1;--pos:50% 50%">
+          <img src="img/50.jpg" alt="50" width="1024" height="1536" decoding="async" loading="lazy">
+        </figure>
+        
+      </div>
+  </div>
+  <div class="epfin" style="--tail:#09090a">
+    <span class="fin">프롤로그 끝</span>
+    <h3>다음 화 — <em>1화 유년기의 장부</em></h3>
+    <p class="sub">본편 이야기는 1화에서 계속 이어집니다.<br>지금은 크랙에서 리네의 선택을 직접 플레이해 보세요.</p>
+    <div class="epnav">
+      <span class="btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg> 1화 준비 중</span>
+      <button class="btn-ghost" data-play=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.4c0 3.6-3.6 6.5-8 6.5-1 0-2-.15-2.9-.43L5 20l.9-3.2C4.7 15.6 4 14 4 12.4 4 8.8 7.6 6 12 6s8 2.8 8 6.4Z"/></svg> 캐릭터톡</button>
+    </div>
+    <button class="btn-gold" style="width:100%;max-width:340px;margin:0 auto" data-play="">
+      크랙에서 캐릭터톡 시작하기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+    </button>
+    <p class="routec">시작 루트를 고르면, 그 나이의 리네로 대화가 시작됩니다.</p>
+    <div class="routes">
+      <button class="route" data-play="1세 유년기">
+        <div class="thumb"><img src="img/06.jpg" alt="1세 유년기 루트" loading="lazy"><span class="age">1세</span>
+          <span class="cap"><b>유년기</b><span>첫 장부</span></span></div>
+        <span class="go">이 루트로 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <button class="route" data-play="14세 별장·사업">
+        <div class="thumb sym"><span class="num">14</span><span class="age">14세</span>
+          <span class="cap"><b>별장·사업</b><span>첫 계약</span></span></div>
+        <span class="go">이 루트로 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <button class="route" data-play="20세 성인·첫날밤">
+        <div class="thumb sym"><span class="num">20</span><span class="age">20세</span>
+          <span class="cap"><b>성인</b><span>첫날밤</span></span></div>
+        <span class="go">이 루트로 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </button>
+    </div>
+  </div></div></div>
+  <nav class="vnav">
+    <button disabled aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H6M11 6l-6 6 6 6"/></svg><span>이전 화</span></button>
+    <button id="vList"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h11"/></svg><span>회차 목록</span></button>
+    <button data-soon="1화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg><span>다음 화</span></button>
+    <button class="play" data-play=""><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg><span>크랙 플레이</span></button>
+  </nav>
+</div>
+
+<div class="sheet-wrap" id="sheetWrap">
+  <div class="scrim" id="scrim"></div>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="메뉴">
+    <div class="grip"></div>
+    <h4><span id="sheetTitle">메뉴</span><button class="x" id="sheetClose" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></h4>
+    <div id="sheetMain">
+      <div class="list">
+        <button class="item on" data-nav="home"><b>홈</b><span>작품 홈 · 표지와 줄거리</span><i>현재</i></button>
+        <button class="item" data-open="pro"><b>프롤로그</b><span>탄생과 비극</span><i>공개</i></button>
+        <button class="item soon" data-soon="1화"><b>1화</b><span>유년기의 장부</span><i>준비 중</i></button>
+        <button class="item soon" data-soon="2화"><b>2화</b><span>남부 별장의 상단</span><i>준비 중</i></button>
+        <button class="item soon" data-soon="3화"><b>3화</b><span>스무 살의 연회장</span><i>준비 중</i></button>
+        <button class="item soon" data-soon="4화"><b>4화</b><span>대륙의 거상</span><i>준비 중</i></button>
+      </div>
+      <div class="sep"></div>
+      <p class="minihead">프롤로그 장면</p>
+      <div class="list"><button class="item act" data-jump="act1"><b>1</b><span>그 밤, 공작가</span><i>바로가기</i></button><button class="item act" data-jump="act2"><b>2</b><span>비극</span><i>바로가기</i></button><button class="item act" data-jump="act3"><b>3</b><span>남겨진 아기</span><i>바로가기</i></button><button class="item act" data-jump="act4"><b>4</b><span>서재의 금화</span><i>바로가기</i></button><button class="item act" data-jump="act5"><b>5</b><span>황금안</span><i>바로가기</i></button></div>
+      <div class="sep"></div>
+      <div class="list">
+        <button class="item" data-nav="world"><b>세계관</b><span>아스텔 제국 · 공작가 · 북부 대공가</span><i>이동</i></button>
+        <button class="item" data-nav="cast"><b>등장인물</b><span>리네와 다섯 남자, 주변 인물</span><i>이동</i></button>
+        <button class="item" data-play=""><b>캐릭터톡</b><span>크랙에서 캐릭터톡 시작하기</span><i>시작</i></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<audio id="bgmAudio" src="bgm.mp3" loop preload="auto" autoplay></audio>
+
+<script>
+(function(){
+  var docEl = document.documentElement;
+  docEl.classList.add('anim');
+  var viewer = document.getElementById('viewer');
+  var vscroll = document.getElementById('vscroll');
+  var vprog = document.getElementById('vprog');
+  var wrap = document.getElementById('sheetWrap');
+  var sheet = document.getElementById('sheet');
+  var sheetTitle = document.getElementById('sheetTitle');
+  var sheetMain = document.getElementById('sheetMain');
+  var N = 38;
+
+  /* ---------- tabs ---------- */
+  var tabs = document.getElementById('tabs');
+  tabs.addEventListener('click', function(e){
+    var b = e.target.closest('[data-tab]');
+    if (!b) return;
+    setTab(b.getAttribute('data-tab'));
+  });
+  function setTab(name){
+    tabs.querySelectorAll('[data-tab]').forEach(function(b){
+      var on = b.getAttribute('data-tab') === name;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    document.querySelectorAll('.pane').forEach(function(p){
+      p.classList.toggle('on', p.id === 'pane-' + name);
+    });
+  }
+
+  /* ---------- fullscreen viewer ---------- */
+  var isOpen = false, lastY = 0;
+  function openViewer(){
+    if (isOpen) return;
+    isOpen = true;
+    lastY = window.scrollY || 0;
+    viewer.classList.add('open');
+    viewer.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('locked');
+    vscroll.scrollTop = 0;
+    vprog.style.width = '0%';
+  }
+  function closeViewer(){
+    if (!isOpen) return;
+    isOpen = false;
+    viewer.classList.remove('open');
+    viewer.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('locked');
+    window.scrollTo(0, lastY);
+  }
+  var fab = document.getElementById('toTopFab');
+  function fabState(){
+    var y = isOpen ? vscroll.scrollTop : (window.scrollY || 0);
+    if (fab) fab.classList.toggle('show', y > 420);
+  }
+  window.addEventListener('scroll', fabState, {passive:true});
+  if (fab) fab.addEventListener('click', function(){
+    if (isOpen) vscroll.scrollTo({top: 0, behavior: 'smooth'});
+    else window.scrollTo({top: 0, behavior: 'smooth'});
+    sfx();
+  });
+  function ambient(){
+    var mid = vscroll.scrollTop + 60;
+    var rows = document.querySelectorAll('.vcanvas .row');
+    var color = '#0b0f16';
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      var top = r.offsetTop;
+      var bottom = top + r.offsetHeight;
+      if (mid >= top && mid <= bottom) {
+        color = (getComputedStyle(r).getPropertyValue('--b') || color).trim();
+        break;
+      }
+      if (mid < top) {
+        color = (getComputedStyle(r).getPropertyValue('--p') || color).trim();
+        break;
+      }
+      color = (getComputedStyle(r).getPropertyValue('--b') || color).trim();
+    }
+    vscroll.style.backgroundColor = color;
+  }
+  vscroll.addEventListener('scroll', function(){
+    ambient();
+    var h = vscroll.scrollHeight - vscroll.clientHeight;
+    var p = h > 0 ? vscroll.scrollTop / h : 0;
+    vprog.style.width = (Math.max(0, Math.min(1, p)) * 100).toFixed(2) + '%';
+    fabState();
+  }, {passive:true});
+
+  /* ---------- overlay reveal ---------- */
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {root: vscroll, rootMargin: '4% 0px 4% 0px', threshold: 0.08});
+    document.querySelectorAll('.vcanvas .ov').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.vcanvas .ov').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- sheets ---------- */
+  var PLAY = '<div class="doc" id="playDoc">'
+    + '<p><b style="font-family:Hahmlet;color:#a3732a;font-size:13.5px">크랙에서 캐릭터톡 시작</b></p>'
+    + '<p>크랙 앱에서 《황금안 아기님에서 대륙 거상까지》을 열고, 시작 루트를 고르면 리네로 첫 대화가 시작됩니다.</p>'
+    + '<p class="q">1세 유년기 시작 · 14세 별장·사업 · 20세 성인·첫날밤</p>'
+    + '<p>같은 세계·같은 인물, 다른 나이의 리네. 고른 루트에 따라 먼저 말을 거는 사람이 달라집니다.</p>'
+    + '<p id="playRoute" style="color:#8a6c36;font-size:12px"></p>'
+    + '<a class="btn-gold" style="height:44px;text-decoration:none" href="prompt:크랙에서 《황금안 아기님에서 대륙 거상까지》 캐릭터톡 링크 좀 보내줘">크랙에서 열기 · 링크 요청</a>'
+    + '<p style="font-size:10px;color:#a2947c;text-align:center;margin:8px 0 0">누르면 나에게 보낼 메시지가 뜹니다.</p>'
+    + '</div>';
+  var NOTICE = '<div class="doc" id="soonDoc">'
+    + '<p class="q">아직 공개 전인 회차입니다.</p>'
+    + '<p><b id="soonName" style="font-family:Hahmlet;color:#a3732a"></b>는 현재 제작 중입니다. 그 사이 이야기는 크랙 캐릭터톡에서 먼저 만날 수 있어요.</p>'
+    + '<p style="font-size:11.5px;color:#91856f">지금 공개 · 프롤로그</p>'
+    + '</div>';
+
+  var FAN = '<svg viewBox="0 0 120 80" aria-hidden="true"><path d="M60 74 L20 30 A46 46 0 0 1 100 30 Z" fill="none" stroke="#d9bd8a" stroke-width="2"/><path d="M60 74 L34 34 M60 74 L48 26 M60 74 L60 22 M60 74 L72 26 M60 74 L86 34" stroke="#d9bd8a" stroke-width="1.4" opacity=".8"/><circle cx="60" cy="76" r="3" fill="#d9bd8a"/></svg>';
+  var CHARS = {"rine": {"name": "리네 아스텔", "short": "리네", "role": "주인공 · 상단주", "faction": "공작가", "age": "20세 (1세 · 6세 · 14세 · 20세 루트)", "look": "순은빛 백금발 · 황금안 / 유년기 단발 → 성인기 롱 웨이브", "desc": "만물의 진가를 꿰뚫어 보는 황금안으로 태어난 소녀. 스무 살에 대륙의 장부를 다시 쓴다.", "q": "이 조건에 못 하겠다면, 다른 상회로 가시죠.", "img": "rine"}, "kardan": {"name": "카르단", "short": "카르단", "role": "북부 대공", "faction": "상회·북부", "age": "20세 시점", "look": "흑발 · 적안 · 검은 코트", "desc": "누구에게도 곁을 주지 않던 북부의 남자. 리네에게 처음 계약 이상의 거래를 건넨다.", "q": "네 목숨의 가치는 얼마지. …직접 증명해 보겠나.", "img": "kardan"}, "rael": {"name": "라엘", "short": "라엘", "role": "황태자", "faction": "황실", "age": "20세 시점", "look": "선명한 금발 · 에메랄드 녹안", "desc": "예법보다 진심이 앞서는 후계자. 연회장에서 리네에게 먼저 말을 건다.", "q": "오늘 연회, 나랑 한 번만 춤춰 줄래?", "img": "rael"}, "leon": {"name": "레온", "short": "레온", "role": "양동생", "faction": "공작가", "age": "20세 시점", "look": "애시브라운 곱슬 · 호박색 눈", "desc": "리네의 장부를 가장 오래 옆에서 지켜본 사람.", "q": "누나, 나 이번엔 안 울었어.", "img": "leon"}, "belloc": {"name": "벨로크", "short": "벨로크", "role": "황금 상단 대표", "faction": "상회·북부", "age": "20세 시점", "look": "다크 브라운 · 금안 · 금테 안경", "desc": "장부로 말하는 동업자. 숫자 앞에서만 솔직하다.", "q": "이번 분기 장부, 이상한 곳이 보이십니까?", "img": "belloc"}, "lucian": {"name": "루시안", "short": "루시안", "role": "은빛 마탑주", "faction": "상회·북부", "age": "20세 시점", "look": "남빛 장발 · 자안", "desc": "세상의 이해타산에 물들지 않는 대마법사.", "q": "이 마탑의 문은, 아무에게나 열리지 않습니다.", "img": "lucian"}, "edward": {"name": "에드워드 공작", "short": "에드워드", "role": "아버지 · 공작", "faction": "공작가", "age": "1세 시점", "look": "다크 실버 머리 · 황금안", "desc": "딸에게 숫자를 가르친 사람. 서재의 장부가 그의 전부다.", "q": "스스로 쓸모를 증명해 보여라.", "img": "edward"}, "mother": {"name": "공작부인", "short": "공작부인", "role": "어머니", "faction": "공작가", "age": "1세 시점", "look": "은빛 백금발 · 보랏빛 눈", "desc": "리네의 백금발과 황금안을 물려준 사람.", "q": "황금안이구나. …세상의 진가를 알아보는 눈을 타고났어.", "img": "mother"}, "lily": {"name": "릴리", "short": "릴리", "role": "전용 하녀", "faction": "공작가", "age": "리네 또래", "look": "연갈색 땋은 머리 · 맑은 연녹안", "desc": "가장 가까운 자리에서 장부를 든 사람.", "q": "아, 아가씨! 이번 달 수익이……!", "img": "lily"}, "aria": {"name": "황녀 아리아", "short": "아리아", "role": "황녀", "faction": "황실", "age": "리네 또래", "look": "찬란한 황금빛 금발 · 보랏빛 자안", "desc": "연회장에서 리네를 처음 견제한 사람. 부채 너머의 시선이 차갑다.", "q": "……그 눈, 아주 없애 버리고 싶군.", "img": "aria"}, "gabriel": {"name": "가브리엘", "short": "가브리엘", "role": "수호기사", "faction": "공작가", "age": "20세 시점", "look": "적갈색 숏컷 · 회갈색 눈", "desc": "어릴 때부터 리네 곁을 지킨 방패.", "q": "오늘도 제가 문 앞에 있겠습니다.", "img": "gabriel"}};
+  var FACT = {"공작가": {"title": "아스텔 공작가", "desc": "빚과 장부, 그리고 초상화 한 장이 남은 집", "base": "공작가 기사단 · 대저택 서재 · 남부 별장", "ids": ["rine", "edward", "mother", "lily", "gabriel", "leon"]}, "황실": {"title": "아스텔 황실", "desc": "가문과 재력이 곧 신분인 궁정. 연회장이 곧 전장", "base": "황실 친위대 · 황궁 연회장 · 제국 아카데미", "ids": ["rael", "aria"]}, "상회·북부": {"title": "황금 상회 · 북부 대공가", "desc": "숫자로 말하는 상단과, 검으로 말하는 북부", "base": "상단 정보망 · 북부 검사단 · 은빛 마탑", "ids": ["kardan", "belloc", "lucian"]}};
+  function avatarHtml(id){
+    var c = CHARS[id];
+    if (!c) return '';
+    var short = c.short || c.name.split(' ')[0];
+    if (c.img) return '<button class="pav" data-char="' + id + '"><img src="img/ch-' + c.img + '.jpg" alt=""><span>' + short + '</span></button>';
+    return '<button class="pav veil" data-char="' + id + '"><span class="vi">' + FAN + '</span><span>' + short + '</span></button>';
+  }
+  function openChar(id){
+    var c = CHARS[id];
+    if (!c) return;
+    resetSheet();
+    sheetTitle.textContent = '인물 상세';
+    sheetMain.style.display = 'none';
+    var doc = document.getElementById('charDoc');
+    if (!doc) {
+      doc = document.createElement('div');
+      doc.id = 'charDoc';
+      doc.className = 'doc';
+      sheet.appendChild(doc);
+    }
+    var head = c.img
+      ? '<img src="img/ch-' + c.img + '.jpg" alt="">'
+      : '<div class="ph2">' + FAN + '</div>';
+    doc.innerHTML =
+      '<div class="chhead">' + head + '<div><b>' + c.name + '</b><span>' + c.role + '</span></div></div>'
+      + '<dl class="chmeta">'
+      + '<div><dt>소속</dt><dd>' + c.faction + '</dd></div>'
+      + (c.age ? '<div><dt>나이</dt><dd>' + c.age + '</dd></div>' : '')
+      + (c.look ? '<div><dt>외형</dt><dd>' + c.look + '</dd></div>' : '')
+      + '</dl>'
+      + '<p>' + c.desc + '</p>'
+      + '<p class="chq">\u201c' + c.q + '\u201d</p>'
+      + '<button class="btn-gold" style="width:100%;height:44px" data-play="' + c.name + '">크랙에서 이 인물과 대화하기</button>';
+    doc.style.display = 'block';
+    wrap.classList.add('open');
+    document.body.classList.add('locked');
+  }
+
+  /* ---------- cast filter / search ---------- */
+  var curFaction = 'all';
+  var grid = document.getElementById('castGrid');
+  var search = document.getElementById('castSearch');
+  var empty = document.getElementById('castEmpty');
+  function applyFilter(){
+    if (!grid) return;
+    var q = (search && search.value || '').trim();
+    var shown = 0;
+    grid.querySelectorAll('.card').forEach(function(card){
+      var okF = curFaction === 'all' || card.getAttribute('data-faction') === curFaction;
+      var okQ = !q || (card.getAttribute('data-name') || '').indexOf(q) >= 0;
+      var show = okF && okQ;
+      card.classList.toggle('hide', !show);
+      if (show) shown++;
+    });
+    document.querySelectorAll('#castFilters .fbtn').forEach(function(b){
+      b.classList.toggle('on', b.getAttribute('data-faction') === curFaction);
+    });
+    if (empty) empty.hidden = shown > 0;
+    var fc = document.getElementById('factionCard');
+    if (fc) {
+      var info = FACT[curFaction];
+      if (!info) { fc.hidden = true; fc.innerHTML = ''; }
+      else {
+        fc.innerHTML = '<div class="fc-h"><b>' + info.title + '</b><span>' + info.desc + '</span></div>'
+          + '<div class="fc-base">' + info.base + '</div>'
+          + '<div class="pavatars">' + info.ids.map(avatarHtml).join('') + '</div>';
+        fc.hidden = false;
+      }
+    }
+  }
+  if (search) search.addEventListener('input', applyFilter);
+  function setFaction(f){ curFaction = f || 'all'; applyFilter(); }
+
+  function resetSheet(){
+    var hi = document.querySelector('#sheetMain [data-nav="home"]');
+    var pi = document.querySelector('#sheetMain [data-open="pro"]');
+    if (hi) { hi.classList.toggle('on', !isOpen); var i1 = hi.querySelector('i'); if (i1) i1.textContent = isOpen ? '이동' : '현재'; }
+    if (pi) { pi.classList.toggle('on', isOpen); var i2 = pi.querySelector('i'); if (i2) i2.textContent = isOpen ? '보는 중' : '공개'; }
+    sheetMain.style.display = '';
+    ['playDoc', 'soonDoc', 'charDoc'].forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) el.style.display = 'none';
+    });
+  }
+  function openSheet(){
+    resetSheet();
+    sheetTitle.textContent = '메뉴';
+    wrap.classList.add('open');
+    document.body.classList.add('locked');
+  }
+  function openPlay(route){
+    resetSheet();
+    sheetTitle.textContent = '크랙에서 캐릭터톡';
+    sheetMain.style.display = 'none';
+    var doc = document.getElementById('playDoc');
+    if (!doc) {
+      doc = document.createElement('div');
+      doc.id = 'playDoc';
+      doc.className = 'doc';
+      doc.innerHTML = PLAY;
+      sheet.appendChild(doc);
+    }
+    doc.style.display = 'block';
+    var r = document.getElementById('playRoute');
+    if (r) r.textContent = route ? ('선택한 루트 · ' + route) : '';
+    wrap.classList.add('open');
+    document.body.classList.add('locked');
+  }
+  function openSoon(label){
+    resetSheet();
+    sheetTitle.textContent = label + ' · 준비 중';
+    sheetMain.style.display = 'none';
+    var s = document.getElementById('soonDoc');
+    if (!s) {
+      s = document.createElement('div');
+      s.id = 'soonDoc';
+      s.className = 'doc';
+      s.innerHTML = NOTICE;
+      sheet.appendChild(s);
+    }
+    s.style.display = 'block';
+    var nm = document.getElementById('soonName');
+    if (nm) nm.textContent = label;
+    wrap.classList.add('open');
+    document.body.classList.add('locked');
+  }
+  function closeSheet(){
+    wrap.classList.remove('open');
+    resetSheet();
+    if (!isOpen) document.body.classList.remove('locked');
+  }
+
+  /* ---------- delegated clicks ---------- */
+  document.addEventListener('click', function(ev){
+    var t = ev.target.closest('[data-open],[data-play],[data-soon],[data-jump],[data-tabgo],[data-char],[data-faction],[data-filter],[data-nav],#toTop,#tocBtn,#menuBtn2,#toTopFab,#vBack,#vList,#bgmBtn,#bgmBtn2,#bgmBtn3,#sheetClose,#scrim');
+    if (!t) return;
+    if (t.id === 'toTop') { window.scrollTo({top:0, behavior:'smooth'}); sfx(); return; }
+    if (t.id === 'tocBtn' || t.id === 'menuBtn2') { openSheet(); return; }
+    if (t.id === 'sheetClose' || t.id === 'scrim') { closeSheet(); return; }
+    if (t.id === 'vBack') { closeViewer(); sfx(); return; }
+    if (t.id === 'vList') { openSheet(); return; }
+    if (t.id === 'bgmBtn' || t.id === 'bgmBtn2' || t.id === 'bgmBtn3') { toggleBgm(); return; }
+    if (t.hasAttribute('data-open')) { closeSheet(); openViewer(); sfx(); return; }
+    if (t.hasAttribute('data-play')) {
+      openPlay(t.getAttribute('data-play') || '');
+      if (!bgmOn) toggleBgm(true);
+      sfx();
+      return;
+    }
+    if (t.hasAttribute('data-soon')) { openSoon(t.getAttribute('data-soon')); sfx(); return; }
+    if (t.hasAttribute('data-jump')) {
+      var id = t.getAttribute('data-jump');
+      closeSheet();
+      setTimeout(function(){
+        if (!isOpen) openViewer();
+        var el = document.getElementById(id);
+        if (!el) return;
+        var top = el.getBoundingClientRect().top - vscroll.getBoundingClientRect().top + vscroll.scrollTop - 8;
+        vscroll.scrollTo({top: top, behavior: 'smooth'});
+      }, 90);
+      sfx();
+      return;
+    }
+    if (t.hasAttribute('data-char')) { openChar(t.getAttribute('data-char')); sfx(); return; }
+    if (t.hasAttribute('data-faction')) { setFaction(t.getAttribute('data-faction')); sfx(); return; }
+    if (t.hasAttribute('data-filter')) {
+      closeSheet();
+      var fac = t.getAttribute('data-filter');
+      if (isOpen) closeViewer();
+      setTab('info');
+      setFaction(fac);
+      setTimeout(function(){
+        var el = document.getElementById('cast');
+        if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }, 220);
+      sfx();
+      return;
+    }
+    if (t.hasAttribute('data-nav')) {
+      var nav = t.getAttribute('data-nav');
+      closeSheet();
+      if (nav === 'home') {
+        if (isOpen) closeViewer();
+        window.scrollTo({top: 0, behavior: 'smooth'});
+      } else {
+        if (isOpen) closeViewer();
+        setTab('info');
+        setTimeout(function(){
+          var el = document.getElementById(nav);
+          if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }, 200);
+      }
+      sfx();
+      return;
+    }
+    if (t.hasAttribute('data-tabgo')) {
+      closeSheet();
+      if (isOpen) closeViewer();
+      setTab(t.getAttribute('data-tabgo'));
+      var p = document.getElementById('pane-info');
+      if (p) setTimeout(function(){ p.scrollIntoView({behavior:'smooth', block:'start'}); }, 140);
+      sfx();
+      return;
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') {
+      if (wrap.classList.contains('open')) closeSheet();
+      else if (isOpen) closeViewer();
+    }
+  });
+
+  /* ---------- audio ---------- */
+  var audio = document.getElementById('bgmAudio');
+  var bgmOn = false;
+  var buttons = [document.getElementById('bgmBtn'), document.getElementById('bgmBtn2'), document.getElementById('bgmBtn3')];
+  var card = document.getElementById('bgmCard');
+  var pbtn = document.getElementById('bgmBtn2');
+  function paint(on){
+    buttons.forEach(function(b){
+      if (!b) return;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (card) card.classList.toggle('playing', on);
+    if (pbtn) pbtn.innerHTML = on ? '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="7" y="5" width="3.4" height="14" rx="1"/><rect x="13.6" y="5" width="3.4" height="14" rx="1"/></svg>' : '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>';
+  }
+  var userMuted = false;
+  function toggleBgm(force){
+    var want = typeof force === 'boolean' ? force : !bgmOn;
+    if (want) {
+      userMuted = false;
+      var pr = audio.play();
+      if (pr && pr.then) {
+        pr.then(function(){ bgmOn = true; paint(true); })
+          .catch(function(){ bgmOn = false; paint(false); });
+      } else {
+        bgmOn = true;
+        paint(true);
+      }
+    } else {
+      userMuted = true;
+      audio.pause();
+      bgmOn = false;
+      paint(false);
+    }
+  }
+  function unlockBgm(){
+    if (userMuted || bgmOn) return;
+    var pr = audio.play();
+    if (pr && pr.then) {
+      pr.then(function(){
+        bgmOn = true; paint(true);
+        ['pointerdown','touchstart','click'].forEach(function(ev){ window.removeEventListener(ev, unlockBgm); });
+      }).catch(function(){});
+    }
+  }
+  unlockBgm();
+  ['pointerdown','touchstart','click'].forEach(function(ev){ window.addEventListener(ev, unlockBgm, {passive:true}); });
+  audio.volume = 0.55;
+
+  var ac = null;
+  function sfx(){
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!ac) ac = new AC();
+      if (ac.state === 'suspended') ac.resume();
+      var t = ac.currentTime, o = ac.createOscillator(), g = ac.createGain();
+      o.type = 'triangle';
+      o.frequency.setValueAtTime(760, t);
+      o.frequency.exponentialRampToValueAtTime(390, t + 0.075);
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.045, t + 0.006);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 0.1);
+      o.connect(g);
+      g.connect(ac.destination);
+      o.start(t);
+      o.stop(t + 0.11);
+    } catch (err) {}
+  }
+
+  /* ---------- notice accordion ---------- */
+  var nAcc = document.getElementById('noticeAcc');
+  var nBody = document.getElementById('noticeBody');
+  if (nAcc && nBody) {
+    nAcc.addEventListener('click', function(){
+      var isOpen = nAcc.getAttribute('aria-expanded') === 'true';
+      nAcc.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+      nBody.hidden = isOpen;
+      nAcc.innerHTML = (isOpen ? '펼치기 ' : '접기 ') +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
+      sfx();
+    });
+  }
+
+  /* ---------- places accordion ---------- */
+  var pAcc = document.getElementById('placesAcc');
+  var pBody = document.getElementById('placesList');
+  function setAcc(isOpen){
+    if (!pAcc || !pBody) return;
+    pAcc.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    pBody.hidden = !isOpen;
+  }
+  if (pAcc && window.matchMedia) {
+    try { setAcc(window.matchMedia('(min-width: 900px)').matches); } catch (e) {}
+  } else { setAcc(true); }
+  if (pAcc) pAcc.addEventListener('click', function(){
+    setAcc(pAcc.getAttribute('aria-expanded') !== 'true');
+    sfx();
+  });
+
+  paint(false);
+})();
+</script>
+</body>
+</html>
